@@ -35,6 +35,9 @@ jobs:
       - name: Install dependencies
         run: pnpm install
 
+      - name: Copy theme assets to public
+        run: cp -n slidev-theme-insep/public/* public/
+
       - name: Build slides
         run: pnpm build --base /${{ github.event.repository.name }}/
 
