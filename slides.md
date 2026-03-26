@@ -1,7 +1,7 @@
 ---
 theme: ./slidev-theme-insep
 layout: cover
-title: "Qualités aérobies : VO2 - Zone de transition"
+title: "Physiologie de l'endurance : évaluation des qualités aérobies et déterminants de la performance"
 info: |
   M1 STAPS EOPS — INSEP / Université Paris Cité
   UE Evaluation - Analyse des capacités du sportif
@@ -9,8 +9,8 @@ transition: slide-left
 mdc: true
 ---
 
-# Qualités aérobies
-## VO2 — Zone de transition
+# Physiologie de l'endurance
+## Évaluation des qualités aérobies et déterminants de la performance
 
 M1 STAPS EOPS — Accompagnement Scientifique de la Performance
 
