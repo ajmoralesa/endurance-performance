@@ -7510,19 +7510,16 @@ layout: default
 <div v-click class="rounded-lg px-4 py-3 text-center" style="background: rgba(44,47,101,0.05); border: 1.5px solid rgba(44,47,101,0.12);">
   <div class="text-2xl font-800 mb-1" style="color: var(--insep-navy);">15'</div>
   <div class="text-xs font-600" style="color: var(--insep-navy);">Présentation</div>
-  <div class="text-[0.65rem] text-gray-500 mt-1">Autonome. Tous les membres parlent.</div>
 </div>
 
 <div v-click class="rounded-lg px-4 py-3 text-center" style="background: rgba(197,159,105,0.06); border: 1.5px solid rgba(197,159,105,0.2);">
   <div class="text-2xl font-800 mb-1" style="color: var(--insep-gold-dark);">5'</div>
   <div class="text-xs font-600" style="color: var(--insep-gold-dark);">Questions des pairs</div>
-  <div class="text-[0.65rem] text-gray-500 mt-1">Au moins 1 question d'un groupe travaillant sur un sport différent.</div>
 </div>
 
 <div v-click class="rounded-lg px-4 py-3 text-center" style="background: rgba(197,36,61,0.05); border: 1.5px solid rgba(197,36,61,0.15);">
   <div class="text-2xl font-800 mb-1" style="color: var(--insep-red);">5'</div>
   <div class="text-xs font-600" style="color: var(--insep-red);">Le coach vous interroge</div>
-  <div class="text-[0.65rem] text-gray-500 mt-1">En personnage. Questions ciblées à des individus nommés.</div>
 </div>
 
 </div>
