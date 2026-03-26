@@ -495,17 +495,6 @@ layout: default
 </div>
 </div>
 
-<!--
-NARRATION CLICK-BY-CLICK :
-- Slide initiale : "Qu'est-ce qui rend cela possible ?" — laisser 5 secondes de silence. La salle doit sentir le poids de la question.
-- Click 1 : Les deux questions — "Deux questions. Première : qu'est-ce qui détermine le plafond ? Votre capacité maximale. Deuxième : qu'est-ce qui détermine combien de temps vous pouvez rester PROCHE de ce plafond ?"
-- Click 2 : Les indices — "Le plafond, c'est le VO₂max. Y rester, ce sont les seuils, l'économie, la durabilité. Mais ne définissez rien encore dans votre tête."
-- Click 3 : Phrase de conclusion philosophique — "Les méthodes changent, les principes restent. La physiologie, c'est comprendre le pourquoi AVANT le comment. C'est ça qu'on va faire ici."
-- Click 4 : "Ces deux questions SONT le module. Tout ce qu'on va faire pendant 8 séances tourne autour de ça."
-
-Ce slide est le pivot entre le 'hook' émotionnel (les athlètes) et la structuration conceptuelle (les modèles).
--->
-
 ---
 layout: default
 ---
@@ -523,14 +512,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Poser la question frontalement : "Le 400m, c'est de l'endurance ? Levez la main ceux qui disent oui."
-- La plupart diront non. Quelques-uns hésiteront.
-- "Et le 800m ? Le 1500m ? Où met-on la frontière ?"
-- Laisser le débat s'installer 1-2 minutes avant de passer au slide suivant.
--->
 
 ---
 layout: default
@@ -665,18 +646,6 @@ layout: default
   </div>
 </div>
 
-<!--
-NARRATION CLICK-BY-CLICK :
-- Slide initiale : 100m et 400m visibles. "Le 100m, OK, c'est du sprint. Le 400m aussi... mais déjà 40% aérobie."
-- Click 1 : 800m (highlight) — "Et voilà la surprise. Le 800m — 1min43 — est DÉJÀ 60-70% aérobie. Qui l'avait anticipé ?"
-- Click 2 : 1500m — "Le 1500m, 77% aérobie. Ingebrigtsen court à 26 km/h pendant 3:26, et les 3/4 de l'énergie vient du système aérobie."
-- Click 3 : 10 000m — "Au 10 000m, on est à 93%. Le sprint final est anaérobie, mais le reste..."
-- Click 4 : Marathon — "Et le marathon, quasi 100% aérobie."
-- Click 5 : Résumé — "L'endurance ne commence pas au marathon. Elle est déjà là au 800m."
-
-Réf. : Spencer & Gastin (2001), Med Sci Sports Exerc 33(1):157-162
--->
-
 ---
 layout: default
 ---
@@ -717,16 +686,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION CLICK-BY-CLICK :
-- Click 1 : Définition — "Voilà la définition vers laquelle on voulait arriver ensemble. L'endurance ce n'est pas 'courir longtemps'. C'est la capacité à soutenir une vitesse ou une puissance donnée le plus longtemps possible. Et ça repose sur deux choses : un gros moteur métabolique, et une conversion efficace de cette énergie en mouvement."
-- Click 2 : Exemples — "Ingebrigtsen à 95% de VO₂max pendant 3:26, c'est de l'endurance. Kiptum à 84% pendant 2h, c'est aussi de l'endurance. La durée change, la fraction change, mais le concept est le même."
-- Click 3 : Continuum énergétique — "Petit rappel : ATP-PCr, glycolyse, phosphorylation oxydative. Ces systèmes ne s'allument pas l'un après l'autre — ils se chevauchent. On verra ça en détail en séance 5."
-- Click 4 : Question finale — "Et voilà la question qui doit rester en suspens : si le 800m est déjà aérobie, que veut dire 'aérobie' exactement ? Au niveau cellulaire ? Ne répondez pas — on y viendra."
-
-Connexion : Séances 3-5 pour la réponse cellulaire/mitochondriale.
--->
 
 ---
 layout: default
@@ -895,15 +854,6 @@ layout: default
   </div>
 </div>
 
-<!--
-NARRATION CLICK-BY-CLICK :
-- Click 1 : Thermorégulation — "Premier avantage humain : on transpire. Les quadrupèdes halètent. Quand il fait chaud, un cheval ou une antilope doit s'arrêter pour ne pas surchauffer. Nous, on continue."
-- Click 2 : Anatomie — "Deuxième avantage : notre corps est CONÇU pour la course d'endurance. Bramble et Lieberman, Nature 2004 : le tendon d'Achille qui stocke l'énergie élastique, le ligament nucal qui stabilise la tête, le grand fessier — le plus gros muscle du corps — optimisé pour l'extension de hanche à la course."
-- Click 3 : Chasse par persistance — "Et voilà à quoi tout ça servait. La chasse par persistance : on courait derrière l'animal pendant des heures, sous le soleil, jusqu'à ce qu'il s'effondre de surchauffe. Aucun autre prédateur sur Terre ne fait ça. C'est documenté chez les San du Kalahari, chez les Tarahumara."
-- Click 4 : Vidéo — "Regardez cette séquence : un chasseur San capture une antilope simplement en la faisant courir jusqu'à l'épuisement thermique."
--->
-
-
 ---
 layout: default
 dark: true
@@ -959,19 +909,6 @@ dark: true
 </div>
 </div>
 
-<!--
-NARRATION CLICK-BY-CLICK :
-- Slide initiale : "Chaque année au Pays de Galles, depuis 1980, il y a une course de 35 km de trail : des humains contre des chevaux. Le Man vs. Horse Marathon."
-- Click 1 : VO₂max — "Le cheval a un VO₂max de ~180 mL/kg/min. Le coureur, ~70. Presque 3 fois moins."
-- Click 2 : Résultat — "Le cheval gagne presque toujours. Mais en 2004 et 2007, deux années de forte chaleur, c'est l'humain qui l'emporte. Pourquoi ? Parce que quand il fait chaud, notre système de refroidissement par la sueur fait la différence. Le cheval halète, surchauffe, doit ralentir."
-- Click 3 : Question — Laisser un silence. "Alors, si le VO₂max ne suffit pas à prédire le résultat d'une course de 35 km... qu'est-ce que c'est VRAIMENT, la performance en endurance ?"
-- Click 4 : Tags — NE PAS les commenter en détail. Juste les montrer. "Ce n'est pas juste le moteur."
-- Transition : "Maintenant qu'on a vu les athlètes, les records, les animaux — construisons le cadre conceptuel."
-
-Ce slide ferme la Partie 1 et lance la transition vers la Partie 2 (Modèles).
-Le Man vs. Horse Marathon est un fait documenté, vérifiable, plus défendable scientifiquement que la comparaison avec l'antilope.
--->
-
 ---
 layout: section
 ---
@@ -1021,15 +958,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Manchester, 1923. Archibald Vivian Hill — déjà prix Nobel — court à fond sur une piste en herbe. Ses collègues lui courent derrière avec des sacs de Douglas pour collecter son air expiré."
-- Click 1 : Détails — "Avec des moyens rudimentaires, ils font une découverte fondamentale : il existe un PLAFOND. Au-delà d'une certaine intensité, la consommation d'O₂ n'augmente plus. C'est la naissance du concept de VO₂max."
-- Click 2 : Thread — "Hill a découvert le plafond. Mais comment le mesurer de façon fiable ?"
-
-Réf. : Hill & Lupton (1923), QJM os-16(62):135-171
--->
-
 ---
 layout: default
 ---
@@ -1074,16 +1002,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Stockholm, années 50. Per-Olof Åstrand et Christensen transforment la physiologie de l'exercice en science quantitative."
-- Click 1 : Les 3 cartes — "Ils systématisent le test d'effort par paliers sur ergocycle. Ils créent le nomogramme Åstrand-Rhyming — certains d'entre vous l'ont peut-être utilisé en licence. Et ils produisent les premières normes de VO₂max par âge et sexe."
-- Click 2 : Phrase clé — "L'ergomètre transforme le labo : on peut maintenant comparer, reproduire, publier."
-- Click 3 : Thread — "Hill a découvert le plafond. Åstrand a montré comment le mesurer. Mais qu'est-ce qui le DÉTERMINE ?"
-
-Réf. : Åstrand & Rhyming (1954), J Appl Physiol 7(2):218-221
--->
 
 ---
 layout: default
@@ -1132,18 +1050,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Dallas, 1966. Bengt Saltin — un Suédois de 31 ans — convainc 5 jeunes hommes de rester au lit pendant 3 semaines. Pas de douche debout, pas de marche, rien."
-- Click 1 : Protocole — "Ensuite, 8 semaines d'entraînement intensif."
-- Click 2 : Résultats — "Résultat : −27% de VO₂max après l'alitement. 27 pour cent. En 3 semaines. Et tout est restauré — et même dépassé — après l'entraînement. Le VO₂max est PLASTIQUE."
-- Click 3 : Follow-up — "Le plus beau : 30 ans plus tard, McGuire retrouve ces mêmes hommes. À 50 ans, ils avaient perdu plus de VO₂max par le vieillissement que par les 3 semaines d'alitement. Réfléchissez à ça."
-- Click 4 : Thread — "Hill a trouvé le plafond, Åstrand l'a mesuré, Saltin a montré qu'il est malléable. Mais le plafond prédit-il la performance ?"
-
-Réf. : Saltin et al. (1968), Circulation 38(S5):VII-1 ; McGuire et al. (2001), Circulation 104(12):1350-1357
-Connexion : Séances 3-4 Garcia (manipulation du transport d'O₂), Séance 5 (déterminants VO₂max).
--->
-
 ---
 layout: default
 ---
@@ -1186,20 +1092,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Muncie, Indiana. Années 70. David Costill, dans un labo universitaire modeste, fait quelque chose de radical : il prélève du muscle chez des coureurs élites."
-- Click 1 : Biopsie — "Il systématise la biopsie musculaire en science du sport. Fibres, enzymes, capillaires — il cartographie tout."
-- Click 2 : Cartographie — "VO₂max, types de fibres, capacités oxydatives — pour la première fois, on a un portrait complet du coureur d'endurance."
-- Click 3 : Découverte clé — "Et voilà la surprise : la performance en marathon ne corrèle PAS seulement avec le VO₂max. L'économie de course et le seuil lactique sont au moins aussi importants. C'est la naissance du modèle des 'Big Three'."
-- Click 4 : Thread — "Hill a trouvé le plafond. Åstrand l'a mesuré. Saltin a montré qu'il est plastique. Costill a montré que le plafond seul ne prédit pas la performance. Chaque question a ouvert la suivante."
-
-Réf. : Costill (1977), Ann NY Acad Sci 301:49-63 ; Costill, Thomason & Roberts (1973), Med Sci Sports 5(4):248-252 ; Farrell, Wilmore, Coyle, Billing & Costill (1979), Med Sci Sports 11(4):338-344
-Connexion : Séance 5 (modèle Joyner & Coyle — Big Three).
--->
-
-
 
 ---
 layout: section
@@ -1255,18 +1147,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION CLICK-BY-CLICK :
-- Slide initiale : poser la question, laisser réfléchir 10s
-- Click 1 : VO2max — "La plupart d'entre vous misent sur VO2max. C'est le réflexe classique."
-- Click 2 : Seuil — "Mais Costill nous a montré que le plafond seul ne suffit pas..."
-- Click 3 : Économie — "Et Kiptum court à 21 km/h avec un VO2max qui n'est pas le plus élevé jamais mesuré."
-- Click 4 : Modal button — "Regardons les données réelles de Jones et al. (2021) sur des marathoniens sub-2:10."
-
-Réf. : Joyner & Coyle (2008), J Physiol 586(1):35-44
-Connexion : Ce cadre sera le fil rouge des séances 5, 6 et 7.
--->
 
 ---
 clicks: 7
@@ -1815,34 +1695,6 @@ clicks: 6
 
 <DeterminantsModel :step="$clicks" />
 
-<!--
-NARRATION CLICK-BY-CLICK (composant DeterminantsModel — révélation progressive) :
-
-- État initial (0 clicks) : Seul le bandeau "Performance" est visible en haut, les 3 colonnes sont des squelettes gris.
-  → "Voici le modèle intégré de la performance en endurance. On va le construire étape par étape."
-
-- Click 1 : Pilier AÉROBIE se révèle (rouge, mis en avant).
-  → "Premier pilier : l'énergie aérobie. VO₂max, seuil lactique, fraction d'utilisation, cinétique de l'O₂. C'est le modèle classique de Joyner & Coyle (2008) — le 'big three' qui a dominé la littérature pendant 15 ans."
-
-- Click 2 : Pilier ANAÉROBIE se révèle (navy, mis en avant). Le pilier aérobie reste visible mais s'atténue.
-  → "Deuxième pilier : l'énergie anaérobie. Masse musculaire, recrutement neuromusculaire, capacité tampon. Même en endurance, les accélérations, les sprints finaux, les relances en montée font appel à ce système."
-
-- Click 3 : Pilier RENDEMENT MÉCANIQUE se révèle (gold, mis en avant). Les deux autres s'atténuent.
-  → "Troisième pilier : le rendement mécanique — l'économie. Anthropométrie, technique, fibres musculaires. Rappelez-vous Kiptum : pas le VO₂max le plus élevé, mais une économie exceptionnelle."
-
-- Click 4 : La barre RÉSISTANCE À LA FATIGUE apparaît en bas des piliers.
-  → "Sandbakk et al. (2023) ajoutent la résistance à la fatigue : substrats, thermorégulation, fatigue centrale et périphérique. Un facteur transversal qui module tout le reste."
-
-- Click 5 : RÉCUPÉRATION apparaît tout en bas. Tous les éléments sont visibles.
-  → "Et enfin la récupération — la capacité à restaurer ces systèmes entre les efforts. Le modèle complet est là."
-
-- Click 6 : Le pilier AÉROBIE est re-mis en avant (highlighted), les autres s'atténuent. Callout apparaît.
-  → "Voilà le cadre complet. Mais ce module se concentre ICI — sur le pilier aérobie. VO₂max, seuils, domaines d'intensité."
-
-Réf. : Joyner & Coyle (2008), J Physiol 586(1):35-44 ; Sandbakk et al. (2023)
-Connexion : Ce modèle est le fil rouge du module. Séances 5-7 développent chaque pilier.
--->
-
 ---
 layout: default
 ---
@@ -1883,21 +1735,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION CLICK-BY-CLICK :
-- Encadré durabilité visible d'emblée — "Le profil physiologique mesuré en début de test est-il stable tout au long de la performance ? Maunder et al. posent la question en 2021."
-- Click 1 : Question 1 — "Votre seuil lactique à la minute 20 est-il le même qu'à l'heure 3 ?"
-- Click 2 : Question 2 — "Deux athlètes identiques sur le papier, mais un qui 'fade' moins — comment on capture ça ?"
-- Click 3 : Question 3 — "Et surtout : est-ce qu'on peut entraîner la durabilité ?"
-- Click 4 : "On y reviendra en séance 7. Pour l'instant, gardez ce concept en tête."
-
-Réf. : Maunder E et al. (2021). Sports Med 51:1619-1628
-Connexion Séance 7 : domaines d'intensité, adaptations à l'entraînement, durabilité.
-Ne PAS développer davantage ici — c'est un teaser de ~3 min.
--->
-
-
 
 ---
 layout: default
@@ -1972,15 +1809,6 @@ layout: default
 Chaque groupe reçoit un seul email. Vous ne connaîtrez les autres cas qu'au moment des présentations orales.
 </div>
 
-<!--
-NARRATION :
-- Faire apparaître les emails un par un (v-click) : "Ce matin, le département a reçu 5 emails de 5 coachs différents."
-- Laisser un temps de suspense entre chaque clic — les étudiants voient les noms, les sports, les objets.
-- "Cyclisme, marathon, judo, aviron, triathlon — cinq sports, cinq problèmes, cinq coachs avec des personnalités très différentes."
-- "Chaque groupe va recevoir UN seul de ces emails. Vous ne verrez pas les autres. Votre mission : décrypter la demande, identifier ce qui manque, et proposer une stratégie."
-- Distribuer les emails imprimés aux groupes à ce moment.
--->
-
 ---
 layout: default
 ---
@@ -2030,14 +1858,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Vous avez reçu un email d'un coach. Prenez 20 minutes en groupe pour le décortiquer."
-- "Ne cherchez pas la bonne réponse — cherchez les bonnes questions. Qu'est-ce que le coach a réellement besoin de savoir ? Quels tests pourraient y répondre ? Et surtout — qu'est-ce que vous ne savez pas encore ?"
-- "La dernière question est la plus importante. C'est elle qui va guider votre travail dans ce module."
-- Après 20 min : chaque groupe fait un résumé d'1 minute de sa réflexion initiale.
--->
 
 ---
 layout: default
@@ -2097,15 +1917,6 @@ layout: default
   </div>
 </div>
 
-<!--
-NARRATION :
-- "Voici ce qui vous attend au labo INSEP."
-- Parcourir les images : "Quark CPET — c'est votre outil principal, l'analyseur métabolique breath-by-breath. Le K5 est sa version portable, pour le terrain."
-- "Tapis Cosmos instrumenté, Lode Excalibur pour le vélo — chaque groupe travaillera sur l'ergomètre adapté à son scénario coach."
-- "Prélèvements lactate au doigt — vous apprendrez le geste demain."
-- Résumé : "5 chaînes métaboliques, 2 tapis, 2 vélos, 2 ergomètres aviron. Demain matin, vous touchez à tout."
--->
-
 ---
 layout: section
 ---
@@ -2113,12 +1924,6 @@ layout: section
 # Préparation labo
 
 <div class="text-lg opacity-70 mt-2">Sécurité, équipement & plan d'exploration</div>
-
-<!--
-NARRATION :
-- "Avant de toucher au matériel demain, quelques règles essentielles."
-- Transition vers la sécurité et la planification de la session 2.
--->
 
 ---
 layout: default
@@ -2174,13 +1979,6 @@ layout: default
   </div>
 </div>
 
-<!--
-NARRATION :
-- "Quelques règles absolues. D'abord côté sujet : consentement, critères d'arrêt clairs, échauffement systématique."
-- "Côté matériel : la calibration n'est pas optionnelle — un test sans calibration ne vaut rien. Vérifiez l'étanchéité du masque. Et pour le lactate : gants, hygiène, DASRI."
-- "La règle d'or : en cas de doute, on arrête. Toujours."
--->
-
 ---
 layout: default
 ---
@@ -2231,15 +2029,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Demain matin, 3 heures au labo. Pas de protocole imposé — c'est une exploration libre."
-- "Mais 'libre' ne veut pas dire 'sans préparation'. Vous devez arriver avec un plan."
-- Révéler les questions une par une : "Que voulez-vous essayer en premier ? Qui sera votre cobaye ? Quelles mesures collecter ?"
-- "L'ergomètre doit correspondre à votre scénario coach — si vous avez le cycliste, vous allez sur le Lode."
-- "Rédigez ce plan maintenant, en groupe. 20 minutes."
--->
-
 ---
 layout: default
 ---
@@ -2280,16 +2069,6 @@ layout: default
     </div>
   </div>
 </div>
-
-<!--
-NARRATION :
-- "Dernière chose avant de partir : votre premier livrable."
-- "Ce soir, vous répondez à votre coach par email. Pas un rapport — un email professionnel."
-- "Identifiez les ambiguïtés, demandez ce qui manque, et proposez une première piste de test."
-- "Le ton compte. Vous êtes à l'INSEP, vous êtes des scientifiques du sport. Le coach doit vous faire confiance."
-- "Et attention : le coach va répondre. Il va poser d'autres questions, résister, défendre ses habitudes. C'est le jeu."
--->
-
 
 ---
 layout: cover
@@ -2435,15 +2214,6 @@ layout: default
   </div>
 </div>
 
-<!--
-NARRATION :
-- Afficher les questions collectées en Session 2 (adaptées aux vraies questions des étudiants).
-- "Voilà ce que vous avez demandé après votre première session de labo."
-- Révéler progressivement — chaque question est un hook pour le contenu à venir.
-- "Le RER, la VE, les critères de VO₂max, le choix de protocole — tout ça, on y répond aujourd'hui."
-- Dernier click : "La confusion de la Session 2 était intentionnelle. Maintenant on va la transformer en compréhension."
--->
-
 ---
 layout: default
 ---
@@ -2498,17 +2268,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION CLICK-BY-CLICK :
-- "Vos coachs ont des convictions. Certaines sont fausses, d'autres sont des simplifications. À vous de les déconstruire — poliment, mais avec des preuves."
-- Click 1 : "220 − âge. Qui peut déjà expliquer pourquoi c'est un problème ?" (réponse attendue des étudiants)
-- Click 2 : "VO₂max de 68 chez une marathonienne élite — est-ce VRAIMENT le facteur limitant ? Souvenez-vous du modèle Joyner & Coyle."
-- Click 3 : "4 mmol/L comme référence universelle — on va voir pourquoi c'est dangereux."
-- Click 4 : "1500 m vs 2000 m — même moteur ? On verra que la contribution anaérobie change tout."
-- Click 5 : "L'économie est fixe ? Maunder et al. diraient le contraire..."
-- "Aujourd'hui vous donne les outils pour répondre à chacune de ces idées reçues."
--->
 
 ---
 layout: section
@@ -2572,13 +2331,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "On a vu Fick en Session 1. Aujourd'hui on va creuser chaque terme."
-- Click 1 : "La question fondamentale : est-ce la livraison (côté gauche) ou l'utilisation (côté droit) qui limite ? Réponse : ~70-75% central, 25-30% périphérique chez la plupart des gens."
-- Click 2 : "Et c'est EXACTEMENT pour ça que l'EPO et les transfusions sanguines augmentent le VO₂max — Johan vous l'a montré. Si c'était les mitochondries qui limitaient, ajouter plus d'hémoglobine ne changerait rien."
--->
-
 ---
 layout: default
 ---
@@ -2637,14 +2389,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "La FCmax est génétique. L'entraînement n'y change rien. Elle baisse d'environ 1 bpm par an."
-- Click 2 : "220 − âge : d'où ça vient ? Fox et al. 1971. C'est une RÉGRESSION, pas une loi physiologique. L'écart-type est de ±12 bpm. Pour un athlète de 24 ans, sa FCmax pourrait être de 184 comme de 208. C'est INUTILISABLE pour prescrire des zones."
-- Click 3 : "Groupe 1 — votre coach Patrick Renaud utilise cette formule. Maintenant vous avez l'argument pour lui expliquer pourquoi il doit mesurer la FCmax, pas l'estimer."
-- Click 4 : "La seule solution : la mesurer. Un test maximal bien conduit. C'est ce que vous ferez en Session 6."
--->
 
 ---
 layout: default
@@ -2729,15 +2473,6 @@ layout: default
   <a href="https://doi.org/10.1055/s-2005-837628" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">An et al. (2006), <em>Int J Sports Med</em> 27(1):31-36</a>
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Trois niveaux de preuve. D'abord l'héritabilité : les études de jumeaux montrent que 80 à 86% de la variance de la FCmax est génétique. Les études familiales comme HERITAGE arrivent à 47-56%. Et les GWAS récents ont identifié 30 loci, enrichis en gènes du système nerveux autonome et des canaux ioniques — exactement les systèmes qui contrôlent le rythme cardiaque."
-- Click 2 : "HERITAGE, c'est LA preuve expérimentale. 750 sédentaires, même programme pendant 20 semaines. Le VO₂max augmente de 15-20%, avec une variabilité énorme. Mais la FCmax ? Elle bouge de 2 à 4 bpm. C'est dans l'erreur de mesure. Le même stimulus d'entraînement produit des réponses radicalement différentes sur le VES et la FCmax."
-- Click 3 : "Et Tanaka apporte la preuve épidémiologique. 351 études, presque 19 000 sujets. Il propose 208 − 0.7 × âge au lieu de 220 − âge. Mais le résultat le plus important : la droite de régression est IDENTIQUE chez les entraînés et les sédentaires. Si l'entraînement pouvait augmenter la FCmax, on verrait deux droites distinctes. On n'en voit qu'une seule."
--->
-
-
-
 ---
 layout: default
 ---
@@ -2811,15 +2546,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Si la FCmax est fixe, il n'y a qu'UNE façon d'augmenter le débit cardiaque : augmenter le VES."
-- Click 1 : "Frank-Starling : plus de sang arrive au cœur, plus les fibres s'étirent, plus la contraction est forte."
-- Click 2 : "Avec l'entraînement chronique : la cavité ventriculaire s'agrandit. C'est le cœur d'athlète — hypertrophie excentrique."
-- Click 3 : "Les chiffres : ~70 mL chez un sédentaire, ~120 chez un entraîné, et jusqu'à ~200 chez l'élite mondial. C'est un facteur 3."
-- Click 4 : "Question ouverte : le VES plafonne-t-il à mi-effort comme le pensait Åstrand, ou continue-t-il d'augmenter chez les élites ? Gledhill 1994 penche pour la deuxième option. Ça reste débattu."
--->
-
 ---
 layout: default
 ---
@@ -2875,15 +2601,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Le volume sanguin augmente avec l'entraînement — le plasma d'abord (en quelques jours), puis les globules rouges (semaines à mois)."
-- Click 2 : "Johan vous a montré la tHb-mass et la méthode CO-rebreathing. Voici la physiologie NORMALE : ~4 mL d'O₂ supplémentaires par minute pour chaque gramme d'Hb ajouté. La relation est linéaire. C'est pour ça que le dopage sanguin fonctionne — c'est un raccourci vers ce que l'entraînement fait naturellement."
-- Click 3 : "Exception fascinante : la désaturation artérielle chez les élites. Le cœur pompe tellement de sang que les poumons n'arrivent plus à saturer l'hémoglobine à temps. Le maillon faible de la chaîne de Wasserman change quand le moteur est trop puissant."
--->
-
-
-
 ---
 layout: default
 ---
@@ -2938,13 +2655,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Le critère classique : le plateau. Mais attention — 30 à 50% des sujets ne montrent PAS de plateau. Poole & Jones 2017 sont provocateurs : 'VO₂peak is no longer acceptable'. Mais en pratique, il faut parfois s'en contenter."
-- Click 2 : "Les critères secondaires : RER ≥ 1.10, FC ≥ 95% prédite (avec toutes les réserves qu'on a vues sur la prédiction), lactate ≥ 8, RPE ≥ 18."
-- Click 3 : "La meilleure solution : le bout de vérification. Récupération, puis charge supramax. Si vous retrouvez le même VO₂ → c'est un vrai max. PRÉVOYEZ-LE pour la Session 6."
--->
-
 ---
 layout: default
 ---
@@ -2982,14 +2692,6 @@ layout: default
 <div class="ref-line mt-1 text-[9px] opacity-60">
   <a href="https://doi.org/10.1152/japplphysiol.01063.2016" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Poole & Jones (2017), <em>J Appl Physiol</em> 122(4):997-1002</a>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "VO₂max = vous avez PROUVÉ que c'est le maximum. Plateau, critères secondaires, ou bout de vérification."
-- Click 2 : "VO₂pic = le plus haut que vous avez mesuré, point. Pas de garantie que c'est le vrai max."
-- "Poole & Jones 2017 — titre provocateur : 'VO₂peak is no longer acceptable'. Ils estiment qu'en 2017, on a les outils pour exiger le vrai VO₂max dans la recherche."
-- "Pour vos scénarios coach avec des athlètes élites : visez le VO₂max. Incluez le bout de vérification."
--->
 
 ---
 layout: default
@@ -3042,13 +2744,6 @@ layout: default
 <div class="ref-line mt-2 text-[9px] opacity-60">
   <a href="https://doi.org/10.1123/ijspp.2017-0441" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Haugen et al. (2018), <em>Int J Sports Physiol Perform</em> 13(6):678-686</a>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Haugen utilise l'équation de Fick comme outil prédictif. Que faudrait-il pour dépasser 8 L/min ? Des valeurs extrêmes pour CHAQUE composante simultanément. FC de 200 — rare chez un athlète endurant. VES de 200 mL — jamais mesuré de façon fiable. Da-vO₂ de 200 — à la limite physiologique. Hémoglobine à 17 — sans dopage, quasi impossible."
-- Click 2 : "8 litres par minute. Mais ça ne donne que 80 mL/kg/min pour un athlète de 100 kg. Pour avoir 96 comme Dæhlie, il faudrait être léger ET avoir un débit cardiaque monstre."
-- Click 3 : "La conclusion de Haugen : le plafond réaliste est 7.0 à 7.5 L/min. Au-delà, on est dans le domaine du dopage — ou de l'erreur de mesure."
--->
 
 ---
 layout: default
@@ -3109,13 +2804,6 @@ layout: default
   <a href="https://doi.org/10.1123/ijspp.2017-0196" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Sandbakk et al. (2018), <em>Int J Sports Physiol Perform</em> 13(1):2-8</a>
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Même exercice chez les femmes. Le VES est plus faible — cœur plus petit — et l'hémoglobine naturellement plus basse."
-- Click 2 : "On arrive à ~5 L/min absolu. C'est le plafond théorique. Personne ne l'a atteint de façon confirmée."
-- Click 3 : "Deux points importants. D'abord, la différence H/F de 15-20% s'explique par la physiologie, pas par l'entraînabilité. Ensuite — et c'est crucial — on manque cruellement de données chez les athlètes féminines d'élite. La plupart de nos 'records' reposent sur des études avec 5-10 sujets."
--->
-
 ---
 layout: default
 ---
@@ -3123,11 +2811,6 @@ layout: default
 # Simulateur de Fick <span class="text-base font-normal text-gray-400 ml-2">Manipulez les déterminants du V̇O₂max</span>
 
 <FickSimulator />
-
-<!--
-NARRATION :
-"On vient de voir les plafonds théoriques — maintenant, c'est à vous de jouer. Ce simulateur utilise exactement l'équation de Fick qu'on a vue. Déplacez les curseurs pour voir l'effet de chaque paramètre. Commencez par le profil sédentaire, puis passez aux presets entraîné et élite. Remarquez que le VES est le levier le plus puissant — c'est le facteur limitant central. Essayez aussi d'augmenter l'hémoglobine au-delà de 17 g/dL… on comprend vite l'intérêt du dopage sanguin — et pourquoi le passeport biologique surveille l'Hb."
--->
 
 ---
 layout: default
@@ -3199,12 +2882,6 @@ layout: default
 </div>
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Absolu ou relatif ? Tout dépend de la biomécanique. À gauche, les sports portés — l'aviron, le cyclisme sur plat. Ce qui compte, c'est les litres par minute. Les rameurs font 1m98, 98 kg, et 7 litres. À droite, les sports contre la gravité — course, ski de fond. Là, ce sont les mL par kg qui comptent. Les coureurs font 1m70, 57 kg, et 85 mL/kg. Regardez la différence morphologique entre Boucheron et Bardet — deux athlètes d'endurance élite, deux corps radicalement différents."
-- Click 2 : "Appliquez ça à VOS athlètes. Le judoka du G3 a pris 5 kg — son VO₂max absolu n'a peut-être pas bougé, mais son relatif a chuté. Pour le rameur du G4, c'est l'inverse qui compte. Le triathlète du G5 doit jongler entre les trois."
--->
-
 ---
 layout: default
 ---
@@ -3212,11 +2889,6 @@ layout: default
 # Absolu vs relatif — Le classement s'inverse
 
 <AbsoluRelatifChart />
-
-<!--
-NARRATION :
-"Maintenant, voyons ça en action. En absolu, c'est le rameur qui domine — 7 litres par minute. Mais cliquez sur 'Relatif'… et regardez le classement s'inverser complètement. Le rameur tombe dernier, le skieur de fond passe premier. C'est exactement le même VO₂max, juste exprimé différemment. Essayez avec les femmes — même phénomène. C'est pour ça que l'unité que vous choisissez change tout dans l'interprétation."
--->
 
 ---
 layout: default
@@ -3275,13 +2947,6 @@ layout: default
 </div>
 </div>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "On vient de voir absolu vs relatif — mais le mL/kg/min cache un piège mathématique. Quand on divise par la masse, on suppose implicitement que la relation VO₂-masse est linéaire avec un exposant de 1. Or l'allométrie montre que l'exposant réel est entre 0.67 et 0.79. Le mL/kg/min pénalise systématiquement les athlètes lourds."
-- Click 2 : "Regardez cet exemple. Un rameur de 90 kg avec 5.4 L/min fait 60 mL/kg/min — modeste. Un coureur de 60 kg avec 4.5 L/min fait 75 — excellent. Mais si on corrige allométriquement, l'écart passe de 25% à seulement 9%. Qui a vraiment le meilleur moteur aérobie ?"
-- Click 3 : "Appliquez ça à vos athlètes. Le judoka du G3 qui a pris 5 kg — sa chute en mL/kg/min est amplifiée par cet artefact. Le rameur du G4 avec un faible relatif — c'est un mirage statistique."
--->
 
 ---
 layout: default
@@ -3395,14 +3060,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Ce phénomène se voit dans le règne animal. La souris fait 160 mL/kg/min, l'humain élite 85, l'éland 40 — le ratio diminue avec la taille. Mais les espèces athlétiques cassent la règle : le chien courant fait 200, le cheval 180. Cheval et éland ont la même masse mais un facteur 4,5 de différence. Le mL/kg/min ne neutralise pas la taille — il la confond avec la capacité aérobie."
-- Click 2 : "En pratique, le mL/kg/min reste pertinent dans beaucoup de situations — en course à pied, en comparaison intra-sport avec des gabarits homogènes. Mais il faut corriger quand on compare entre sports, entre gabarits très différents, ou pendant la croissance."
-- Click 3 : "Le message clé : il n'y a pas d'exposant unique correct — ça dépend de votre échantillon. L'important c'est de savoir que le mL/kg/min n'est pas neutre. Gardez ça en tête quand vous comparez vos athlètes."
--->
-
 
 ---
 layout: default
@@ -3728,13 +3385,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Le pyruvate est au carrefour. Soit il va dans la mitochondrie pour être oxydé, soit il est converti en lactate par la LDH. Ce n'est pas un chemin de 'dernier recours' — c'est un carrefour métabolique normal."
-- Click 2 : "Le terme 'seuil anaérobie' de Wasserman 1964 a induit en erreur des générations. Le lactate monte parce que la production dépasse la clairance — PAS parce qu'il manque de l'O₂. Brooks 1985 : 'Le terme anaerobic threshold devrait être abandonné.'"
-- Click 3 : "La navette du lactate : le lactate n'est pas un déchet. Il circule entre cellules, alimente le cœur, est recyclé en glucose par le foie. C'est un CARBURANT et une molécule de signalisation."
--->
-
 ---
 layout: default
 ---
@@ -3777,13 +3427,6 @@ layout: default
 
 </div>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "LT1 — le premier seuil. La première fois que la production de lactate dépasse la clairance de façon soutenue. Chez un entraîné, c'est autour de 70-80% VO₂max."
-- Click 2 : "LT2 — le deuxième seuil. L'accélération. Les mécanismes de clairance sont débordés. C'est le 'point de bascule' métabolique. 80-90% VO₂max chez l'entraîné."
-- Click 3 : "Ces deux seuils vont correspondre aux frontières des domaines d'intensité — on verra ça en détail en Session 7."
--->
 
 ---
 layout: center
@@ -4163,19 +3806,6 @@ tr:nth-child(even) { background: rgba(44, 47, 101, 0.02); }
 
 </div>
 
-<!--
-NARRATION :
-- Révéler ligne par ligne. Chaque méthode en ~30 secondes.
-- Click 1 : "Inspection visuelle — on regarde la courbe et on décide. Simple mais subjectif."
-- Click 2 : "Dmax — mathématiquement objectif mais sensible aux points extrêmes."
-- Click 3 : "Dmax modifié — amélioration : on part du LT1 au lieu du premier point."
-- Click 4 : "Log-log — transformation logarithmique, rupture de pente."
-- Click 5 : "OBLA : 4 mmol/L. Le plus simple... et le plus dangereux."
-- Click 6 : "Coach G3, Thierry Marchand, dit 'il faut qu'il tienne au-dessus de 4'. Maintenant vous savez : 4 mmol/L n'est PAS un critère universel. Chez un athlète élite, le MLSS peut être à 2-3 mmol/L. Appliquer 4 mmol/L à tout le monde est une erreur."
-- "En Session 6, vous appliquerez PLUSIEURS de ces méthodes à vos données. Comparer les résultats est plus informatif qu'un seul chiffre."
--->
-
-
 ---
 layout: default
 ---
@@ -4235,14 +3865,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "MLSS : le gold standard historique. La plus haute intensité avec un lactate stable. Physiologiquement significatif."
-- Click 2 : "Le protocole : 3 à 5 visites au labo, sur des jours séparés. 30 min à charge constante à chaque fois."
-- Click 3 : "Le problème évident : c'est impraticable. Pas pour votre Session 6, pas pour un suivi d'athlète régulier."
-- Click 4 : "Et voilà le débat ouvert : la puissance critique est systématiquement au-dessus du MLSS. Jones et al. 2019 disent que la CP est meilleure. On en reparle en Session 7."
--->
 
 ---
 layout: center
@@ -4319,12 +3941,6 @@ layout: section
 
 <div class="text-xl text-gray-400 mt-2">La relation puissance-durée</div>
 
-<!--
-NARRATION :
-- "On avait ouvert le débat MLSS vs puissance critique en Session 5. Maintenant on va plonger dans le modèle."
-- "La puissance critique et W' ne sont pas juste des paramètres mathématiques — ce sont des seuils physiologiques fondamentaux qui définissent les limites de la performance humaine."
--->
-
 ---
 layout: default
 ---
@@ -4398,13 +4014,6 @@ En 1925, A.V. Hill observe que la relation entre vitesse et temps de maintien ch
 
 </div>
 
-<!--
-NARRATION :
-- "Hill en 1925 : les records du monde en course et natation suivent une relation hyperbolique — pas linéaire."
-- Click 1 : "Monod & Scherrer en 1965 formalisent ça mathématiquement pour des contractions musculaires isolées. Ils inventent le terme 'puissance critique'."
-- Click 2 : "Ce n'est pas un artefact du cyclisme. On retrouve cette relation chez toutes les espèces testées, y compris le crabe fantôme et le pur-sang. C'est une propriété fondamentale de la bioénergétique."
--->
-
 ---
 layout: default
 clicks: 7
@@ -4413,15 +4022,6 @@ clicks: 7
 # Relation puissance-durée <span class="text-base font-normal text-gray-400 ml-2">Explorez la courbe hyperbolique</span>
 
 <PowerDurationCurve :step="$clicks" />
-
-<!--
-NARRATION :
-- "On a fait passer 4 tests temps-limite à un cycliste. Voici le premier résultat..."
-- Clicks 1-4 : "2 minutes à 447 W... 5 minutes à 350... 10 min, 312... 20 min, 296."
-- Click 5 : "Le modèle hyperbolique s'ajuste : P = CP + W'/t"
-- Click 6 : "Mais ce modèle peut s'écrire autrement. Linéaire W-t : c'est Monod & Scherrer 1965. Linéaire P-1/t : la pente et l'intercept s'inversent. Et le 3-param ajoute un Pmax."
-- Click 7 : "Avec le modèle 3-param, on ajoute un plafond Pmax. Jouez avec le curseur."
--->
 
 ---
 layout: center
@@ -4527,15 +4127,6 @@ layout: default
 }
 </style>
 
-<!--
-NARRATION :
-- "CP n'est pas qu'un chiffre sur une courbe. C'est la frontière physiologique la plus importante en physiologie de l'exercice."
-- Click 1 : "En dessous : tout se stabilise. L'organisme trouve un état d'équilibre."
-- Click 2 : "Au-dessus : rien ne se stabilise. Le VO₂ monte vers le max, le lactate s'accumule, la PCr se dégrade. L'échec est une question de temps, pas de si."
-- Click 3 : "Jones et al. 2008 ont prouvé ça directement dans le muscle avec la spectroscopie ³¹P. C'est du données intramusculaires, pas juste du sang."
-- Click 4 : "Point critique : CP n'est PAS soutenable indéfiniment. C'est un maximum, pas une zone de croisière. 20-40 min typiquement."
--->
-
 ---
 layout: default
 ---
@@ -4618,17 +4209,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "W' c'est le réservoir. Quand vous êtes au-dessus de CP, vous puisez dedans. Quand il est vide, c'est fini."
-- Click 1 : "Historiquement, on pensait que c'était un réservoir purement anaérobie : PCr, glycolyse, un peu d'O₂ lié à la myoglobine."
-- Click 2 : "Mais la réalité est plus nuancée. La composante lente du VO₂ — cette dérive du coût en O₂ — est directement liée à W'. Plus votre muscle perd en efficience, plus vous consommez de W'."
-- "Et l'entraînement fait bouger CP et W' en sens opposés. Un coureur de fond très entraîné a un CP élevé mais un W' plus petit — le domaine sévère est rétréci."
-- Click 3 : "Conclusion : arrêtez de penser 'aérobie vs anaérobie'. C'est un système intégré."
--->
-
-
-
 ---
 layout: default
 ---
@@ -4679,13 +4259,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "W' n'est pas qu'un stock d'énergie chimique. Oui, PCr, glycogène et O₂ myoglobinique contribuent — mais ce n'est qu'une partie de l'histoire."
-- Click 1 : "La composante neuromusculaire est tout aussi importante. Burnley a montré le rôle de la fatigue périphérique. Kordi et ses collègues ont démontré que la CSA musculaire, la force isométrique maximale et le taux de développement de force prédisent fortement W'. Regardez la corrélation : r = 0.83 entre MVT et PPO."
-- Click 2 : "Donc W' = énergie disponible PLUS capacité à la convertir en force. Un athlète plus fort a un plus gros W'."
--->
-
 ---
 layout: default
 ---
@@ -4712,14 +4285,6 @@ layout: default
 <div class="text-[0.65rem] text-gray-400 mb-3">
   Morales-Artacho et al. (2024), <em>ECSS Congress</em>, Glasgow
 </div>
-
-<!--
-NARRATION :
-- "Voici des résultats que j'ai présentés au congrès ECSS à Glasgow en 2024."
-- "Pmax, Vmax et le lactate maximal expliquent entre 67 et 72% de la variance de W', selon le modèle d'estimation utilisé."
-- "C'est la performance neuromusculaire — la capacité à produire de la puissance — et la capacité glycolytique qui déterminent la taille du réservoir W'."
-- Click : "Regardez les corrélations individuelles — relations positives claires. Et attention : les évaluations isométriques ne captent pas la même chose que les tests spécifiques sur ergocycle."
--->
 
 ---
 layout: default
@@ -4768,14 +4333,6 @@ W' n'est pas un réservoir « one shot ». Lorsque la puissance redescend <stron
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "W' n'est pas comme un match qu'on craque une fois. C'est rechargeable — mais pas instantanément."
-- Click 1 : "La reconstitution est exponentielle : si vous récupérez loin sous CP, c'est plus rapide que juste en dessous."
-- Click 2 : "L'intermittent permet de faire plus de travail en domaine sévère qu'un effort continu. C'est pour ça que l'interval training est si efficace."
-- Click 3 : "Cette figure de Lievens 2024 montre bien les courbes de reconstitution à différentes intensités de récupération. Plus on est loin sous CP, plus la reconstitution est rapide."
--->
 
 ---
 layout: default
@@ -4859,16 +4416,6 @@ disabled: true
 
 </div>
 
-<!--
-NARRATION :
-- "Le même modèle peut s'écrire de trois façons différentes. Mathématiquement équivalentes."
-- Click 1 : "La forme linéaire travail-temps : la pente c'est CP, l'ordonnée à l'origine c'est W'. Très intuitif."
-- Click 2 : "La forme P vs 1/t : cette fois la pente c'est W' et l'intercept c'est CP."
-- "En théorie, les trois formulations donnent les mêmes CP et W'. En pratique, le choix du modèle et des essais prédictifs peut influencer les résultats."
-- Click 3 : "Le modèle 3-param existe pour les durées très courtes. Mais en recherche, on reste sur le 2-param."
-- Click 4 : "Et n'oubliez pas : ce sont des hypothèses. L'hypothèse 2 — efficience constante — est violée dès que la composante lente de VO₂ apparaît."
--->
-
 ---
 layout: default
 disabled: true
@@ -4940,15 +4487,6 @@ disabled: true
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Comment on mesure CP et W' concrètement ?"
-- "La méthode de référence : 3 à 7 essais à puissance constante jusqu'à épuisement. Chaque essai sur un jour différent. Exhaustif pour les sujets."
-- Click 1 : "Le 3-minutes all-out : une révolution. Un seul test. Pédalez à fond pendant 3 min. Les 30 dernières secondes = CP. Le travail total au-dessus = W'."
-- Click 2 : "Et pour le terrain : les capteurs de puissance en cyclisme permettent d'estimer CP à partir des données d'entraînement. Très utilisé dans les équipes pro."
-- Click 3 : "Attention : Bergstrom et al. montrent que CP est assez robuste entre méthodes (~5% de variation). Mais W' peut varier de 27%. C'est un paramètre plus fragile."
--->
 
 ---
 layout: default
@@ -5039,14 +4577,6 @@ disabled: true
 
 </div>
 
-<!--
-NARRATION :
-- "Qu'est-ce qui détermine votre CP ? Pas un seul facteur — une interaction."
-- Click 1 : "Mitchell et al. : plus vous avez de fibres de type I et de capillaires, plus votre CP est élevée. Logique — c'est la machinerie oxydative périphérique."
-- Click 2 : "Goulding & Marwood 2023 — une revue magistrale : CP dépend de l'interaction entre l'apport et l'utilisation d'O₂. L'hyperoxie l'augmente, la position supine la diminue."
-- Click 3 : "Et c'est LA différence clé avec le VO₂max : le VO₂max est limité par le cœur, CP est plus sensible au muscle. C'est pourquoi on peut améliorer CP par l'entraînement sans bouger le VO₂max."
--->
-
 ---
 layout: default
 disabled: true
@@ -5132,14 +4662,6 @@ CP sépare le domaine <strong>lourd</strong> (heavy) du domaine <strong>sévère
 
 </div>
 
-<!--
-NARRATION :
-- "CP sépare le domaine lourd du sévère. C'est LE seuil de la fatigue."
-- Click 1 : "Rioja et al. 2020 — méta-analyse : CP est systématiquement 5-10% au-dessus du MLSS. Ils ne sont PAS interchangeables."
-- Click 2 : "Chaque domaine a son empreinte : en modéré, tout est stable. En lourd, ça se stabilise mais avec un délai. En sévère, rien ne se stabilise — le VO₂ monte jusqu'au max, le lactate s'accumule, l'échec est programmé."
-- Click 3 : "Pourquoi CP plutôt que MLSS ? Parce que le MLSS autorise une petite dérive. CP non. Au-dessus de CP, il n'y a AUCUN état stable possible. C'est la frontière la plus nette."
--->
-
 ---
 layout: default
 disabled: true
@@ -5222,19 +4744,6 @@ disabled: true
 
 </div>
 
-<!--
-NARRATION :
-- "Maintenant, comment ça s'applique à vos coaches ?"
-- "G1 Cycliste : c'est le cas le plus direct. Capteur de puissance → CP en temps réel. W'bal sur Garmin, TrainingPeaks, WKO."
-- Click 1 : "G2 Coureur : on dit vitesse critique, pas puissance critique. Et D' en mètres au lieu de W' en joules. Muniz-Pumares montre qu'on peut l'estimer avec le GPS d'entraînement."
-- Click 2 : "G3 Judoka : le combat est intermittent dans le domaine sévère. W' et sa reconstitution sont critiques."
-- Click 3 : "G4 Rameur : le 2000m, c'est 6-7 minutes au-dessus de CP. Le VO₂max vous permet d'y être, mais c'est W' qui détermine à quelle puissance."
-- Click 4 : "G5 Triathlète : CP est différente en natation, vélo et course. Et l'exercice préalable réduit W' — c'est le couplage inter-segments."
-- Click 5 : "Vanhatalo & Jones 2017 : CP n'est pas que pour le continu. Ça marche aussi pour l'intermittent."
--->
-
-
-
 ---
 layout: section
 ---
@@ -5242,14 +4751,6 @@ layout: section
 # Économie de mouvement
 
 <div class="text-xl text-gray-400 mt-2">Le troisième pilier — le plus sous-estimé</div>
-
-<!--
-NARRATION :
-- "On a couvert le VO₂max, les seuils, la puissance critique. Il reste un troisième pilier du modèle de Joyner & Coyle — et c'est peut-être le plus sous-estimé."
-- "Rappelez-vous la Session 1 : on avait trois paramètres dans l'équation de la performance en endurance. L'économie est le dernier qu'on n'a pas encore approfondi."
--->
-
-
 
 ---
 layout: default
@@ -5351,14 +4852,6 @@ const showCoutModal = ref(false)
   </div>
 </div>
 
-<!--
-NARRATION :
-- "D'abord, de quoi on parle exactement."
-- "En course : l'économie, c'est combien d'O₂ vous consommez pour courir à une vitesse donnée. L'unité la plus robuste : mL par kg par km — elle ne dépend pas de la vitesse de test."
-- "En vélo : on a accès à la puissance mécanique, donc on peut calculer un ratio. C'est l'efficience mécanique brute, le gross efficiency. Typiquement 20 à 25%."
-- Click 1 : "Attention à la confusion classique : économie et efficience ne sont PAS la même chose. En course, on ne connaît pas la puissance mécanique produite — donc on ne peut pas calculer un vrai ratio d'efficience. On reste sur l'économie."
--->
-
 ---
 layout: default
 ---
@@ -5408,15 +4901,6 @@ layout: default
     20 mL/kg/km de différence en économie compense <strong>largement</strong> 5 mL/kg/min de VO₂max. Sur un marathon, B arrive ~7 min avant A.
   </div>
 </div>
-
-<!--
-NARRATION :
-- "L'équation de Joyner, publiée en 1991. Vitesse au seuil = VO₂max fois pourcentage d'utilisation, divisé par le coût en O₂ par km."
-- Click 1 : "Coureur A : un gros moteur, 80 de VO₂max. Mais un coût de 200. Résultat : 20.4 km/h au seuil."
-- Click 2 : "Coureur B : 75 de VO₂max — 5 de moins ! Mais un coût de 180. Résultat : 21.3 km/h. B est plus rapide au seuil que A."
-- Click 3 : "Faites le calcul : 20 mL/kg/km de différence d'économie compense largement 5 de VO₂max. Sur un marathon, ça fait ~7 minutes."
-- Click 4 : "Rappel — Coach G2, Sarah Diallo, 2h28 avec 68 de VO₂max. 68 c'est déjà exceptionnel pour une femme. Le levier, c'est probablement l'économie."
--->
 
 ---
 layout: default
@@ -5511,15 +4995,6 @@ layout: default
   <a href="https://doi.org/10.1249/00003677-197700050-00004" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Cavagna (1977), <em>Exerc Sport Sci Rev</em> 5(1):89</a> · <a href="https://doi.org/10.1016/s0021-9290(00)00064-6" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Komi (2000), <em>J Biomech</em> 33(10):1197-1206</a>
 </div>
 
-<!--
-NARRATION :
-- "Pour comprendre ce qui détermine l'économie, on va utiliser trois lentilles."
-- Click 1 : "Lentille métabolique : les fibres de Type I sont intrinsèquement plus efficientes que les Type II. Le couplage mitochondrial, le substrat utilisé, et même le coût de la ventilation — tout ça contribue."
-- Click 2 : "Lentille biomécanique : en course, le corps fonctionne comme un système masse-ressort. Blickhan 1989 l'a formalisé. Le tendon d'Achille stocke et restitue l'énergie élastique — c'est le cycle étirement-détente de Komi. Et Lichtwark 2007 montre que la raideur du tendon d'Achille est optimisée pour l'efficience."
-- Click 3 : "Lentille structurelle : la longueur du tendon, la forme du calcanéus, la distribution de masse dans les jambes. Ce sont des caractéristiques qu'on hérite."
-- Click 4 : "Maintenant la question clé : parmi ces trois, lesquelles peut-on modifier ? Réponse : le métabolique est très modifiable, le biomécanique partiellement, le structurel très peu."
--->
-
 ---
 layout: default
 ---
@@ -5606,17 +5081,6 @@ layout: default
   <a href="https://doi.org/10.1038/nature03052" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Bramble & Lieberman (2004), <em>Nature</em> 432:345-352</a>
 </div>
 
-<!--
-NARRATION :
-- "Rappelez-vous la Session 1 : on avait parlé de Bramble & Lieberman, de la chasse de persistence, du coût du transport. Maintenant on a les 3 lentilles — et on peut réinterpréter tout ça."
-- Click 1 : "Lentille biomécanique : notre tendon d'Achille est exceptionnellement long par rapport aux primates. C'est un ressort qui stocke et restitue de l'énergie à chaque foulée."
-- Click 2 : "Lentille structurelle : le gluteus maximus. Lieberman 2006 a montré qu'il n'est activé que pendant la course, pas la marche. C'est un muscle sélectionné par l'évolution pour la locomotion rapide."
-- Click 3 : "Pontzer 2016 unifie tout : le coût dépend de la masse fois la longueur des membres. C'est un modèle élégant."
-- "Et le tableau du coût du transport : l'humain à 3.4 J/kg/m — pas le meilleur, mais il court longtemps grâce à la thermorégulation."
-- Click 4 : "L'humain n'est pas le plus économique en absolu — le kangourou gagne. Mais la combinaison endurance + thermorégulation est unique."
-- Click 5 : "Et voilà le point clé : l'évolution a optimisé EXACTEMENT les facteurs qu'on vient de décrire — biomécanique, structurel, métabolique."
--->
-
 ---
 layout: default
 ---
@@ -5692,15 +5156,6 @@ layout: default
     </div>
   </div>
 </div>
-
-<!--
-NARRATION :
-- "Les coureurs est-africains dominent le demi-fond et le marathon depuis des décennies. Pourquoi ?"
-- "Lucia 2006 a étudié les meilleurs Érythréens : une économie de course exceptionnelle — environ 185 mL/kg/km vs 210 chez les Espagnols — avec un VO₂max similaire entre les deux groupes (~74 vs ~78, non significatif). Ce n'est PAS le moteur qui les distingue, c'est l'économie."
-- Click 1 : "Kunimasa 2014 apporte l'explication anatomique : les coureurs kényans ont un tendon d'Achille plus long et des fascicules plus courts que les Japonais. Exactement ce que notre lentille biomécanique prédit : plus de stockage élastique, moins de travail musculaire."
-- Click 2 : "Mais attention au piège du déterminisme génétique. Nature ET nurture. Ces enfants courent des kilomètres chaque jour dès l'âge de 5-6 ans, souvent en altitude. L'entraînement pendant le développement façonne aussi ces structures."
-- Click 3 : "Et voici la figure de Lucia 2006 — regardez la différence de coût en O₂ entre Érythréens et Espagnols à chaque vitesse. Les coureurs est-africains sont systématiquement plus économiques."
--->
 
 ---
 layout: default
@@ -5825,16 +5280,6 @@ layout: default
   </div>
 </div>
 
-<!--
-NARRATION :
-- "Comment mesure-t-on l'économie concrètement ?"
-- "En course : paliers de 4 à 6 min en dessous de LT1. On attend le steady-state, on moyenne les 1-2 dernières minutes, et on exprime en mL/kg/km."
-- "En vélo : même principe de steady-state, mais on calcule le gross efficiency car on connaît la puissance mécanique."
-- Click 1 : "Le piège numéro un : le RER. Si le RER dépasse 1.0, vous n'êtes plus en zone fiable. Le CO₂ ne reflète plus le métabolisme oxydatif. Le calcul est faux."
-- Click 2 : "Question pour les groupes G2 et G5 : vos mesures en labo, est-ce que vous étiez en steady-state ? Le RER était-il en dessous de 1.0 ? Si non, vos valeurs ne sont pas fiables."
-- Click 3 : "Maintenant, comment on passe de VO₂ à des watts métaboliques ? C'est l'équivalent calorique. L'énergie par litre d'O₂ dépend du substrat — regardez la table. On multiplie, on convertit en watts, et on a notre P_metab. Exemple concret : 2.5 L/min à RER 0.85, ça donne 848 W métaboliques, soit environ 29.5 % d'efficience brute."
--->
-
 ---
 layout: default
 ---
@@ -5925,18 +5370,6 @@ layout: default
   <div class="text-sm font-700" style="color: var(--insep-navy);">L'économie est multifactorielle, contextuelle et entraînable</div>
 </div>
 
-<!--
-NARRATION :
-- "Maintenant on déconstruit l'affirmation de Coach G5. Cinq arguments."
-- Click 1 : "Premier argument : le statut d'entraînement. Des années d'entraînement spécifique améliorent l'économie de 5 à 10%. Saunders 2004."
-- Click 2 : "Deuxième : l'entraînement en force. Støren 2008, étude magnifique : 8 semaines de force maximale → +5% d'économie chez des coureurs déjà bien entraînés. La méta-analyse de Balsalobre-Fernández confirme : 2 à 8%. Les mécanismes : raideur tendineuse, conversion des fibres IIX en IIA, et meilleure efficience neuromusculaire. Et la clé : il faut aller lourd, 85 à 95% du 1RM."
-- Click 3 : "Troisième : la fatigue. L'économie à la minute 10 n'est pas l'économie à la minute 120. C'est le concept de durability de Maunder 2021. Et c'est EXACTEMENT le problème de Lucas Gauthier — après le vélo, son économie de course se dégrade."
-- Click 4 : "Quatrième : les chaussures. Hoogkamer 2018 : les Vaporfly = -4% de coût énergétique. Quatre pourcent ! C'est l'équivalent de PLUSIEURS ANNÉES d'entraînement en force. Dans une paire de chaussures."
-- Click 5 : "Et d'autres facteurs : altitude, température, focus attentionnel."
-- Click 6 : "Conclusion : on raye la citation de Coach G5. L'économie est multifactorielle, contextuelle, et surtout — entraînable."
--->
-
-
 ---
 layout: section
 ---
@@ -5944,12 +5377,6 @@ layout: section
 # Déficit d'O₂ & Capacité Anaérobie
 
 <div class="text-xl text-gray-400 mt-2">MAOD — Maximal Accumulated Oxygen Deficit</div>
-
-<!--
-NARRATION :
-- "On a vu CP et W'. Maintenant on va explorer une autre approche pour quantifier la contribution anaérobie : le Maximal Accumulated Oxygen Deficit."
-- "Le MAOD est un concept clé en physiologie de l'exercice. Il mesure la différence entre la demande en O₂ et ce que le corps peut réellement fournir."
--->
 
 ---
 layout: default
@@ -5993,13 +5420,6 @@ Lors d'un exercice, le V̇O₂ n'atteint pas instantanément la demande métabol
 
 </div>
 
-<!--
-NARRATION :
-- "Quand vous démarrez un exercice, votre VO₂ ne monte pas instantanément. Il y a un délai — une inertie."
-- Click 1 : "En sous-maximal, ce délai est limité. En 2-3 minutes, vous atteignez la demande. Le déficit est petit et comblé par la PCr et la glycolyse."
-- Click 2 : "Mais en supramaximal — au-dessus de VO₂max — la demande n'est JAMAIS satisfaite. Le déficit s'accumule pendant tout l'exercice. C'est ce déficit maximal qu'on mesure avec le MAOD."
--->
-
 ---
 layout: default
 ---
@@ -6039,14 +5459,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Le MAOD se définit comme l'intégrale de la différence entre la demande en oxygène et le VO₂ réellement consommé, pendant un effort supramaximal exhaustif."
-- Click 2 : "La demande, on ne peut pas la mesurer directement au-dessus de VO₂max. On l'estime par extrapolation linéaire à partir de données sous-maximales."
-- Click 3 : "Le VO₂ mesuré, c'est ce que le corps fournit réellement. La différence entre les deux aires — c'est le MAOD. En mL d'O₂ par kg."
-- "Concept de Medbø 1988, revue complète par Noordhof 2010."
--->
 
 ---
 layout: default
@@ -6126,16 +5538,6 @@ layout: default
     </div>
   </div>
 </div>
-
-<!--
-NARRATION :
-- "Le protocole classique du MAOD se fait en 4 étapes."
-- Click 1 : "Étape 1 : établir la relation VO₂-intensité. 4 à 6 paliers sous-maximaux, chacun d'au moins 10 minutes. On obtient une droite de régression."
-- Click 2 : "Étape 2 : extrapoler cette droite au-delà de VO₂max. C'est l'hypothèse de linéarité — on en reparlera dans les limites."
-- Click 3 : "Étape 3 : un effort supramaximal à 110-120% de la PMA, jusqu'à épuisement. Typiquement 2-4 minutes."
-- Click 4 : "Étape 4 : on calcule la différence entre la demande extrapolée et le VO₂ réellement mesuré. C'est le MAOD."
-- Click 5 : "Et voici les données réelles — les paliers incrémentaux à gauche, l'épreuve supramaximale et le déficit à droite."
--->
 
 ---
 layout: default
@@ -6223,15 +5625,6 @@ Athlète masculin, 75 kg, V̇O₂max = 65 mL·kg⁻¹·min⁻¹. Épreuve à 120
 
 </div>
 
-<!--
-NARRATION :
-- "Prenons un exemple concret. Un coureur de 800m, VO₂max de 65."
-- Click 1 : "La demande à 120% = 78 mL par kg par minute. Sur 2.5 minutes, ça fait 195 au total."
-- Click 2 : "Le VO₂ mesuré, en intégrant la cinétique initiale et le plateau, donne environ 125."
-- Click 3 : "MAOD = 195 moins 125 = 70 mL par kg. C'est une valeur typique pour un spécialiste du 800m."
-- Click 4 : "Visuellement : 64% aérobie, 36% anaérobie. Même sur un 800m, l'aérobie domine !"
--->
-
 ---
 layout: default
 ---
@@ -6290,16 +5683,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Le MAOD est la méthode la plus utilisée pour quantifier la capacité anaérobie. Mais elle a des limites sérieuses."
-- Click 1 : "Première limite : l'hypothèse de linéarité. On extrapole une droite au-delà de VO₂max, mais la composante lente du VO₂ viole cette hypothèse."
-- Click 2 : "Spécificité modale : votre MAOD en course et en vélo ne sont pas les mêmes."
-- Click 3 : "Reproductibilité : le résultat dépend du protocole. CV de 10-12%, c'est beaucoup."
-- Click 4 : "La durée de l'épreuve compte aussi. Trop court ou trop long, on sous-estime."
-- Click 5 : "Et la question fondamentale : le MAOD mesure-t-il vraiment la capacité anaérobie ? C'est une estimation indirecte, basée sur des hypothèses."
--->
 
 ---
 layout: default
@@ -6385,16 +5768,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Voici des valeurs typiques de MAOD par discipline. Sans surprise, les sprinters sont en haut."
-- Click 1-2 : "800m autour de 70, cyclisme piste 65."
-- "Et ça descend vers 55 pour le 5000m et 40 pour un sujet non entraîné."
-- Click 3 : "Le MAOD est corrélé aux performances courtes. C'est un prédicteur utile pour le 200m au 800m."
-- Click 4 : "En coaching, ça vous donne le profil anaérobie de l'athlète."
-- Click 5 : "Attention : le MAOD en course est plus élevé qu'en vélo. Ne comparez jamais les deux."
--->
-
 ---
 layout: center
 ---
@@ -6403,11 +5776,6 @@ layout: center
   <img src="/ecsss_2024/correla_matrix.png" class="max-h-[75vh] rounded-lg shadow-xl" />
   <div class="text-xs text-gray-400 mt-3">Morales-Artacho et al., ECSS Congress, Glasgow, 2024</div>
 </div>
-
-<!--
-NARRATION :
-- "Voici une matrice de corrélation issue de nos travaux — présentés à l'ECSS 2024. On voit les relations entre MAOD, puissance critique, et performances."
--->
 
 ---
 layout: center
@@ -6418,11 +5786,6 @@ layout: center
   <div class="text-xs text-gray-400 mt-3">Morales-Artacho et al., ECSS Congress, Glasgow, 2024</div>
 </div>
 
-<!--
-NARRATION :
-- "Zoom sur les corrélations spécifiques — notez les liens forts entre les variables anaérobies et les performances courtes."
--->
-
 ---
 layout: section
 ---
@@ -6430,12 +5793,6 @@ layout: section
 # EPOC
 
 <div class="text-xl text-gray-400 mt-2">La Consommation Excessive d'O₂ Post-Exercice</div>
-
-<!--
-NARRATION :
-- "On a parlé du déficit d'O₂ AVANT et PENDANT l'exercice. Maintenant, parlons de ce qui se passe APRÈS."
-- "L'EPOC — Excess Post-Exercise Oxygen Consumption — c'est le V̇O₂ qui reste élevé après l'arrêt de l'effort."
--->
 
 ---
 layout: default
@@ -6483,15 +5840,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "L'histoire de l'EPOC est fascinante. Trois dates clés."
-- Click 1 : "1922 : Hill et Lupton inventent la dette d'oxygène. L'analogie est simple : vous empruntez de l'énergie anaérobie, vous la remboursez après en O₂."
-- Click 2 : "1933 : Margaria raffine le modèle en deux phases — alactacide rapide, lactacide lente. C'est ce qu'on trouve encore dans beaucoup de manuels."
-- Click 3 : "1984 : Gaesser et Brooks changent tout. Le terme EPOC remplace dette d'O₂. Pourquoi ? Parce que la phase lente n'a rien à voir avec le remboursement du lactate."
-- "Citation directe de Gaesser et Brooks : le concept de dette d'O₂ ne décrit pas correctement les événements métaboliques de la récupération."
--->
-
 ---
 layout: default
 ---
@@ -6534,14 +5882,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Le modèle de Margaria 1933 : deux phases de récupération."
-- Click 1 : "Phase rapide, dite 'alactacide'. Constante de temps de 30 à 60 secondes. On attribue ça à la resynthèse de la PCr et au rechargement de l'O₂ lié à la myoglobine."
-- Click 2 : "Phase lente, dite 'lactacide'. Margaria pensait que le lactate était reconverti en glycogène via le cycle de Cori. 15 à 60 minutes."
-- Click 3 : "Mais le modèle est incomplet. La phase lente persiste même quand le lactate est revenu à zéro. D'autres mécanismes sont en jeu."
--->
 
 ---
 layout: default
@@ -6618,17 +5958,6 @@ layout: default
 <div class="text-[0.65rem] text-gray-400 mt-3">
   <a href="https://doi.org/10.2165/00007256-200333140-00002" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Børsheim & Bahr (2003), <em>Sports Med</em> 33(14):1037-1060</a>
 </div>
-
-<!--
-NARRATION :
-- "La vision moderne de l'EPOC. Phase rapide et phase lente, mais avec des mécanismes bien identifiés."
-- Click 1 : "Phase rapide : la PCr d'abord. 2-5 minutes pour la resynthèse complète."
-- Click 2 : "Recharge de l'oxygène lié à la myoglobine — très rapide, moins de 2 minutes."
-- Click 3 : "Le coût cardiorespiratoire : votre cœur et vos poumons consomment plus d'O₂ qu'au repos."
-- Click 4 : "Phase lente : l'effet Q10 de la température. Plus 1 degré, plus 13% de métabolisme."
-- Click 5 : "Les catécholamines restent élevées. Elles stimulent la lipolyse — c'est en partie ce qui explique l'effet 'brûle-graisse' post-exercice."
-- Click 6 : "Et le cycling des substrats : resynthèse du glycogène, réparation protéique. Tout ça coûte de l'O₂."
--->
 
 ---
 layout: default
@@ -6711,16 +6040,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Premier facteur : l'intensité. Et ce n'est pas linéaire — c'est exponentiel. Doubler l'intensité peut tripler l'EPOC."
-- Click 2 : "La durée amplifie l'effet, mais de façon plus modeste."
-- Click 3 : "HIIT vs continu : à dépense égale, le HIIT gagne. Les perturbations métaboliques sont plus grandes."
-- Click 4 : "Voici des ordres de grandeur. Le SIT — sprint interval training — produit l'EPOC le plus important. La musculation aussi a un EPOC significatif."
--->
-
-
-
 ---
 layout: default
 ---
@@ -6766,17 +6085,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Et voilà la vue d'ensemble. Trois phases temporelles, trois concepts complémentaires."
-- Click 1 : "AVANT et au début : le déficit d'oxygène. Le VO₂ met du temps, l'anaérobie comble. Le MAOD quantifie."
-- Click 2 : "PENDANT : CP et W'. La puissance critique est la frontière. Au-dessus, le W' s'épuise."
-- Click 3 : "APRÈS : l'EPOC. Le VO₂ reste élevé. Tout ce qui a été perturbé doit être restauré."
-- Click 4 : "Et la synthèse : ces trois concepts sont des fenêtres différentes sur le MÊME système. Le MAOD et le W' ont un substrat commun. L'EPOC restaure ce que le déficit a consommé. Trois concepts, un seul système bioénergétique intégré."
--->
-
-
-
 ---
 layout: cover
 ---
@@ -6808,15 +6116,6 @@ layout: section
 
 # Partie 1 — Le paysage des seuils
 
-
-
-<!--
-NARRATION :
-- "Avant de parler de domaines d'intensité, il faut qu'on prenne du recul sur ce qu'on a déjà vu."
-- "En Sessions 5 et 6, vous avez manipulé des seuils. LT1, LT2, VT1, VT2, Dmax, OBLA, MLSS, CP… Beaucoup de sigles, beaucoup de méthodes."
-- "La question d'aujourd'hui : comment tout ça s'organise ? Est-ce que tous ces seuils mesurent la même chose ?"
--->
-
 ---
 layout: default
 ---
@@ -6846,14 +6145,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "25 concepts. Vingt-cinq. Pour mesurer quoi ? Un seuil. Un seul athlète, un seul test, et 25 façons d'analyser les données."
-- Click 1 : "Ça pose une vraie question : est-ce qu'on DÉCOUVRE un phénomène physiologique, ou est-ce qu'on le CONSTRUIT avec notre méthode de détection ?"
--->
-
-
 
 ---
 layout: default
@@ -6911,16 +6202,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Faisons l'inventaire. On va organiser par méthode de détection."
-- "D'abord le lactate sanguin : 7 méthodes différentes rien que pour le lactate. LT1, LT2, OBLA, Dmax, log-log, LTP, IAT."
-- Click 1 : "Les échanges gazeux : GET, VT1, VT2/RCP. Trois marqueurs basés sur la ventilation."
-- Click 2 : "Le MLSS : état stable en charge constante. Le gold standard historique — mais il faut 3 à 5 visites au labo."
-- Click 3 : "Les marqueurs de performance : CP/CS et FTP. Mathématiques, pas physiologiques directement."
-- Click 4 : "Et vous, en Session 6, vous avez utilisé plusieurs de ces méthodes. Est-ce que vos résultats convergeaient ? On y revient."
--->
-
 ---
 layout: default
 ---
@@ -6974,14 +6255,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Malgré la diversité, les seuils se regroupent autour de DEUX frontières physiologiques."
-- "La frontière inférieure : LT1, GET, VT1. La frontière supérieure : LT2, MLSS, RCP, CP."
-- Click 1 : "La frontière inférieure est relativement cohérente entre les méthodes. Bonne nouvelle."
-- Click 2 : "La frontière supérieure, c'est là que ça se complique. Galan-Rioja, méta-analyse 2020 : le MLSS sous-estime la CP de 11%. Le RCP la surestime de 6%. Pour un cycliste avec CP à 300 watts, le MLSS serait à 267 watts et le RCP à 318 watts. C'est un écart de 51 watts — ce n'est PAS la même chose physiologiquement."
--->
 
 ---
 layout: default
@@ -7040,14 +6313,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Raison 1 : la méthode. Les mêmes échantillons de sang, analysés par Dmax, log-log ou OBLA, donnent des seuils différents. Jamnick et al. l'ont montré systématiquement."
-- Click 2 : "Raison 2 : ils ne mesurent pas la même chose. Le lactate mesure une balance production-clairance. La ventilation mesure une réponse à l'acidose. Le MLSS mesure la soutenabilité. La CP mesure une asymptote de performance. Ce sont des phénomènes liés mais pas identiques."
-- Click 3 : "Raison 3 : le paradigme de test. Un seuil de rampe capture une transition pendant un exercice progressif. Le MLSS et la CP capturent une soutenabilité en charge constante. Deux questions différentes, deux réponses différentes."
-- Click 4 : "Raison 4 : le protocole. Tout influence le résultat : la durée des paliers, la taille de l'incrément, le site de prélèvement sanguin. Le seuil est en partie un artefact du protocole."
--->
 
 ---
 layout: default
@@ -7122,15 +6387,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Maintenant, le coup de grâce pour les pourcentages fixes. Iannetta et collègues, 2020, 100 individus testés individuellement."
-- "Le seuil lactique survient entre 45 et 74% du VO₂max. Le MLSS entre 69 et 96%. Regardez le graphique : trois athlètes représentatifs de cet éventail. La ligne pointillée, c'est la prescription '70% VO₂max'."
-- "L'athlète A, seuils bas, est déjà en domaine sévère à 70%. L'athlète B est en lourd. L'athlète C, seuils hauts, est encore en modéré. Le même pourcentage, trois domaines d'intensité différents."
-- Click 1 : "Concrètement, prescrire un même pourcentage à un groupe crée des états physiologiques fondamentalement différents."
-- Click 2 : "Jamnick et al. 2020 résument ça brutalement : prescrire en pourcentage a 'little merit'. C'est L'argument pour une prescription individualisée basée sur les seuils."
--->
-
 ---
 layout: default
 ---
@@ -7179,18 +6435,6 @@ layout: default
   <a href="https://doi.org/10.14814/phy2.14098" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Jones et al. (2019), <em>Physiol Rep</em> 7(10):e14098</a>
 </div>
 
-<!--
-NARRATION :
-- "Voici le cadre que vous devez retenir : le modèle à 4 domaines d'intensité. C'est le modèle le plus utilisé en physiologie de l'exercice aujourd'hui."
-- "L'image montre la courbe puissance-durée. En dessous du GET — le seuil d'échange gazeux, qui correspond grosso modo au premier seuil lactique — on est en domaine modéré. Le VO₂ se stabilise vite, on peut tenir longtemps."
-- "Entre le GET et la puissance critique (CP), on est en domaine lourd. Le VO₂ met plus de temps à se stabiliser — c'est la composante lente — et le lactate est élevé mais stable."
-- "Au-dessus de la CP, domaine sévère. Le VO₂ monte inexorablement vers le max. La réserve W' se vide progressivement, comme un sablier. L'épuisement est inévitable — la question est juste 'quand'."
-- Click 1 : "Et il y a un quatrième domaine : extrême. Au-dessus de VO₂max lui-même. On s'épuise avant même d'atteindre VO₂max."
-- Click 2 : "Le message crucial : les frontières de ce modèle sont le GET, la CP, et VO₂max. Ce sont des seuils physiologiques individuels, pas des pourcentages. C'est exactement la solution au problème qu'on vient de voir."
--->
-
-
-
 ---
 layout: default
 ---
@@ -7216,14 +6460,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Face à cette prolifération de seuils, il y a eu une initiative récente pour harmoniser le vocabulaire."
-- "En 2025, l'ACSM et l'ESSA — les deux plus grandes sociétés savantes en sciences du sport — ont publié un consensus conjoint sur la terminologie de l'intensité d'exercice."
-- "Cette figure résume leur proposition : un continuum unique qui relie la RPE, les domaines d'exercice (modéré, heavy, severe, extreme), la terminologie spécifique au sport, et les descripteurs subjectifs."
-- "C'est une réponse directe au problème qu'on vient de voir : si on ne parle pas le même langage, impossible de comparer les études ou de communiquer efficacement entre chercheurs, coaches et athlètes."
--->
-
 ---
 layout: section
 ---
@@ -7231,12 +6467,6 @@ layout: section
 # Partie 2 — Cinétique du V̇O₂
 
 <div class="text-xl text-gray-400 mt-2">Le mécanisme qui explique les domaines</div>
-
-<!--
-NARRATION :
-- "Ce concept n'a pas été couvert en Session 5. C'est nouveau."
-- "La cinétique du VO₂, c'est la manière dont votre consommation d'oxygène évolue dans le TEMPS quand vous commencez un exercice. Et c'est ce concept qui va nous permettre de comprendre pourquoi les domaines d'intensité existent."
--->
 
 ---
 layout: default
@@ -7284,13 +6514,6 @@ Quand vous passez du repos à un exercice à charge constante, votre V̇O₂ <st
 
 </div>
 
-<!--
-NARRATION :
-- "Imaginez que vous êtes au repos et vous commencez à courir à une allure constante. Votre VO₂ ne passe pas instantanément de 3 mL/kg/min à 40. Il y a un délai."
-- Click 1 : "Ce délai crée un déficit d'oxygène — la différence entre ce que vos muscles ont besoin et ce qu'ils reçoivent réellement. Ce manque est comblé par la PCr et la glycolyse."
-- Click 2 : "Et c'est pour ça que la cinétique du VO₂ est importante pour la performance. Un athlète avec une cinétique rapide atteint son état stable plus vite, utilise moins de réserves anaérobies, et tolère mieux les changements de rythme en course."
--->
-
 ---
 layout: default
 ---
@@ -7335,14 +6558,6 @@ layout: default
     τ = temps pour atteindre ~63% de la réponse totale en V̇O₂. Plus τ est court, plus le déficit est petit, plus la performance est protégée.
   </div>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Phase I, les 15 premières secondes. Le cœur pompe plus vite, plus de sang passe dans les poumons. Le VO₂ monte à la bouche, mais ce n'est pas encore le reflet de ce qui se passe dans les muscles."
-- Click 2 : "Phase II, la montée principale. C'est l'augmentation réelle de la phosphorylation oxydative dans le muscle. On la caractérise par tau — la constante de temps. Un athlète entraîné : tau de 20 à 30 secondes. Non-entraîné : 30 à 45 secondes."
-- Click 3 : "Phase III. Et c'est LÀ que tout se joue. Ce qui se passe après la Phase II dépend de l'intensité de l'exercice. C'est la Phase III qui va nous donner la clé des domaines."
-- Click 4 : "Tau c'est le temps pour atteindre 63% de la réponse. Plus tau est court, plus le déficit d'O₂ est petit."
--->
 
 ---
 layout: default
@@ -7409,16 +6624,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Au-dessus du premier seuil, le VO₂ ne se stabilise pas gentiment après la Phase II. Il continue à dériver vers le haut. C'est la composante lente. Et elle peut ajouter 10 à 25% au coût en O₂. C'est énorme."
-- Click 1 : "Mécanisme principal : le recrutement progressif des fibres de type II. Ces fibres sont moins efficientes — elles consomment plus d'O₂ par unité de force produite."
-- Click 2 : "Deuxième facteur : le coût de la ventilation qui augmente."
-- Click 3 : "Troisième : la température musculaire qui monte — effet Q10."
-- Click 4 : "Et environ 85% de la composante lente vient du muscle actif lui-même, pas du cœur ou des poumons."
-- Click 5 : "Et voilà L'insight fondamental. En domaine lourd, la composante lente apparaît mais finit par SE STABILISER. En domaine sévère, elle NE SE STABILISE PAS — elle pousse le VO₂ inexorablement vers le VO₂max. Cette seule distinction est la plus importante de tout le cadre."
--->
-
 ---
 layout: section
 hide: true
@@ -7427,12 +6632,6 @@ hide: true
 # Partie 3 — Les domaines d'intensité
 
 <div class="text-xl text-gray-400 mt-2">Histoire, traditions, critiques & le modèle à 4 domaines</div>
-
-<!--
-NARRATION :
-- "Maintenant qu'on a les outils — le paysage des seuils et la cinétique du VO₂ — on peut aborder les domaines d'intensité."
-- "Mais on ne va pas juste présenter LE modèle comme une vérité établie. On va retracer son histoire, voir les différentes traditions de recherche, poser un regard critique, et ENSUITE voir le modèle dans son détail."
--->
 
 ---
 layout: default
@@ -7460,14 +6659,6 @@ hide: true
     Poole et al. (2012), <em>Comprehensive Physiology</em> 2(2):933–996
   </a>
 </div>
-
-<!--
-NARRATION :
-- "Voici les deux figures clés du chapitre de Poole dans Comprehensive Physiology."
-- "À gauche : les réponses du V̇O₂ dans les 4 domaines — modéré, heavy, severe, extreme. Notez comment le pattern change fondamentalement à chaque frontière."
-- "En modéré : on atteint un état stable rapidement. En heavy : état stable retardé mais atteignable. En severe : la composante lente pousse vers V̇O₂max sans jamais se stabiliser. En extreme : on atteint V̇O₂max si vite que la composante lente n'a pas le temps d'apparaître."
-- "À droite : le modèle mono-exponentiel de la cinétique. Phase I cardiodynamique, Phase II primaire avec la constante de temps τ, Phase III état stable. La formule en bas — c'est tout ce qu'il faut pour décrire la réponse en modéré."
--->
 
 ---
 layout: default
@@ -7517,15 +6708,6 @@ hide: true
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "1964, Wasserman. Un seul seuil : en dessous c'est aérobie, au-dessus c'est anaérobie. L'observation de base était juste — le lactate monte de façon non-linéaire. Mais l'explication — l'anaérobiose musculaire — était fausse. Brooks l'a démontré depuis."
-- Click 2 : "Années 80 : on passe à deux seuils. Skinner et McLellan d'un côté, l'école allemande de l'autre — Kindermann, Mader. L'OBLA à 4 mmol/L date de cette époque. C'était un estimateur pratique, pas une constante physiologique."
-- Click 3 : "1996 : le tournant. Gaesser et Poole posent LA bonne question : pas 'où est le seuil', mais 'comment le PATTERN de réponse change-t-il avec l'intensité'. Des chiffres aux patterns. C'est le shift intellectuel qui donne naissance au modèle des domaines."
-- Click 4 : "2002 : ajout du domaine extrême par Hill et Poole. Et en 2016, Poole et collègues publient l'énoncé moderne du modèle. C'est principalement le travail de l'école d'Exeter — Jones, Burnley, Vanhatalo."
-- Click 5 : "Question pour vous : chaque expansion est-elle une découverte ou une envie de classification ? Un peu des deux — et faire la distinction est un exercice scientifique utile."
--->
 
 ---
 layout: default
@@ -7586,16 +6768,6 @@ hide: true
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "L'école d'Exeter : Jones, Poole, Burnley. Le modèle des domaines basé sur la cinétique du VO₂. Le plus détaillé physiologiquement. Mais développé principalement en cyclisme à charge constante."
-- Click 2 : "L'école allemande : Mader, Kindermann, Faude. Basé sur le lactate, pragmatique. Le modèle de Mader de 1984 était remarquablement en avance — mais publié en allemand, donc sous-évalué dans la littérature anglophone."
-- Click 3 : "La tradition scandinave : Seiler et les Norvégiens. Ils parlent de 'zones', pas de 'domaines'. Leur approche est pragmatique et inductive : observer ce que font les athlètes d'élite, puis modéliser. Le modèle norvégien actuel utilise le lactate comme un cadran continu — pas des catégories."
-- Click 4 : "La tradition française : Billat. Centrée sur la vitesse. La vVO₂max combine VO₂max et économie dans une seule variable. Le protocole 30-30 traverse les frontières de domaines plusieurs fois par séance — ça remet en question l'idée même de domaines fixes."
-- Click 5 : "Calgary : Iannetta et Murias. Le cadre LTP fait le pont entre les traditions. Et ils ont systématiquement démoli les pourcentages fixes."
-- Click 6 : "Et le monde clinique : mêmes données, objectif complètement différent. Un rappel que le même test physiologique signifie des choses différentes selon la question posée."
--->
-
 ---
 layout: default
 hide: true
@@ -7655,14 +6827,6 @@ hide: true
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Pour les domaines : Poole et Jones montrent que le PATTERN cinétique change qualitativement. Ce ne sont pas juste des 'plus' ou des 'moins'. Ce sont des comportements fondamentalement différents."
-- Click 2 : "Pour le continuum : Brooks, le père de la théorie de la navette lactate. Le lactate est produit en permanence, même au repos. La hausse avec l'intensité est un changement continu de balance, pas un interrupteur."
-- Click 3 : "La synthèse honnête ? Les deux ont raison, mais sur des choses différentes. L'analogie de l'eau qui bout : la température monte continûment, mais l'ébullition est une transition de phase réelle. Des mécanismes continus PEUVENT produire des états discrets."
-- "Les domaines ne sont ni pure fiction ni loi biologique. Ce sont des descriptions utiles — à condition de ne pas les traiter comme des frontières absolues."
--->
-
 ---
 layout: default
 hide: true
@@ -7706,14 +6870,6 @@ hide: true
   <a href="https://doi.org/10.1249/MSS.0000000000000939" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Poole et al. (2016), <em>Med Sci Sports Exerc</em> 48(11):2320-2334</a> ·
   <a href="https://doi.org/10.1080/17461391.2016.1249524" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Burnley & Jones (2018), <em>Eur J Sport Sci</em> 18(1):1-12</a>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Domaine modéré : sous LT1. Tout se stabilise en 2-3 minutes. Lactate au repos, PCr stable. Vous pouvez courir des heures — la limite c'est le glycogène, pas le métabolisme."
-- Click 2 : "Domaine lourd : entre LT1 et CP. La composante lente apparaît mais finit par se stabiliser. C'est un état stable RETARDÉ. Le lactate monte mais se stabilise. C'est exactement ce que le MLSS capture. Vous pouvez tenir 30 à 60 minutes."
-- Click 3 : "Domaine sévère : entre CP et VO₂max. Rien ne se stabilise. RIEN. Le VO₂ monte inexorablement vers le max. Le lactate s'accumule. Le W' s'épuise. L'échec est programmé et prévisible : Tlim = W' / (P − CP)."
-- Click 4 : "Domaine extrême : au-dessus de la puissance maximale aérobie. L'exercice finit AVANT que le VO₂max soit atteint. L'échec est périphérique et mécanique, pas métabolique au sens du W'."
--->
 
 ---
 layout: default
@@ -7775,15 +6931,6 @@ hide: true
 
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "Première critique : le domaine extrême est-il vraiment un domaine distinct, ou juste l'extrémité haute du sévère ? La frontière a une fiabilité médiocre."
-- Click 2 : "Validité écologique : le modèle a été développé en cyclisme à charge constante. La course, l'exercice intermittent, le combat — c'est une autre réalité."
-- Click 3 : "La zone grise : avec un CV de 3 à 7%, pour une CP à 300 watts, l'incertitude est de ±9 à 21 watts. Ça veut dire que si vous prescrivez pile au seuil, vous ne savez pas toujours dans quel domaine vous êtes."
-- Click 4 : "Dotan 2022, 30 pages de critique systématique. CP est trop élevée pour être réellement soutenue. Le modèle extrapole vers l'infini en ignorant la glycogène, la température, la déshydratation."
-- Click 5 : "Et la durabilité — probablement l'avancée conceptuelle la plus importante de la dernière décennie. Les frontières de domaine ne sont PAS fixes. Elles bougent avec la fatigue. Après 2 heures de vélo, les seuils baissent d'environ 10%. Ça change tout pour le marathon et le triathlon."
--->
-
 ---
 layout: default
 hide: true
@@ -7828,15 +6975,6 @@ hide: true
     « All models are wrong, some models are useful. » — George Box (1976)
   </div>
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Cadre binaire : juste soutenable ou pas. Simple, robuste, mais on perd l'information sur ce qui se passe en dessous de CP."
-- Click 2 : "La courbe puissance-durée continue : pas besoin de catégories. Pour 4 minutes d'intervalle, voilà la puissance ; pour 20 minutes de tempo, voilà. Mais ça ne dit pas QUOI entraîner."
-- Click 3 : "Le cadran lactate norvégien : l'intensité comme variable continue. 'S'entraîner à 2 mmol/L' au lieu de 'zone 1'. Pragmatique, individualisé, pas besoin de domaines."
-- Click 4 : "Le taux métabolique critique, avec le NIRS pour évaluer le domaine en temps réel. Une direction future prometteuse."
-- Click 5 : "Et la phrase à retenir pour la suite de votre carrière : tous les modèles sont faux, certains sont utiles."
--->
 
 ---
 layout: default
@@ -7887,16 +7025,6 @@ hide: true
 
 </div>
 
-<!--
-NARRATION :
-- "Malgré toutes ces critiques, le modèle a été fonctionnellement validé. Inglis, Iannetta et Murias, 2024. Un ECR — un vrai essai contrôlé randomisé, pas juste une observation."
-- Click 1 : "L'entraînement en domaine modéré n'a PAS augmenté le VO₂max — pas différent du groupe contrôle."
-- Click 2 : "Le domaine lourd a produit des gains modérés."
-- Click 3 : "Le domaine sévère — HIIT — a produit le plus grand gain : +6.2 mL/kg/min."
-- Click 4 : "Le domaine extrême — SIT — gains intermédiaires."
-- Click 5 : "Ce que ça valide : le domaine d'intensité contrôle le stimulus adaptatif. Le modèle peut être imparfait, les frontières floues — mais la réalité physiologique est robuste. Différents domaines, différentes adaptations."
--->
-
 ---
 layout: section
 ---
@@ -7904,12 +7032,6 @@ layout: section
 # Partie 4 — Adaptations à l'entraînement
 
 <div class="text-xl text-gray-400 mt-2">Ce qui change — et de combien</div>
-
-<!--
-NARRATION :
-- "On a vu les domaines d'intensité. Maintenant la question du coach : qu'est-ce qui change concrètement quand on s'entraîne ? Et surtout : de combien ?"
-- "On va faire une synthèse rapide avec des CHIFFRES — parce que le coach veut des ordres de grandeur, pas juste 'ça s'améliore'."
--->
 
 ---
 layout: default
@@ -7978,16 +7100,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Un tableau de synthèse avec des ordres de grandeur. Ce ne sont pas des chiffres à apprendre par cœur, mais des repères pour le coach."
-- "VO₂max : +15-25% chez le non-entraîné. Mais chez le déjà-entraîné, 3 à 7% par bloc, et moins de 2-3% par an chez l'élite. HERITAGE : variabilité de 0 à +1000 mL/min pour le MÊME programme."
-- "Les seuils : LT2 passe de 65-75% à 80-90% du VO₂max. C'est ÉNORME. Et c'est le paramètre le plus entraînable chez l'athlète déjà formé."
-- "CP : +5-15%, suit les seuils. W' : quasi-insensible à l'entraînement en endurance."
-- "L'économie : +2-8%, améliorée par le renforcement musculaire (+3-5% supplémentaires)."
-- Click 1 : "Le cas Radcliffe. VO₂max stable à 70 pendant toute la carrière. Mais le LT2 est passé de 78 à 88% du VO₂max. La vitesse au seuil a gagné 2 km/h. C'est ça qui a fait la différence entre 2h25 et 2h15. Le message : chez l'élite, le shift de seuil est ROI."
--->
 
 ---
 layout: default
@@ -8069,18 +7181,6 @@ hide: true
 </div>
 </div>
 
-<!--
-NARRATION :
-- "Ce tableau donne des ordres de grandeur. Mais d'où viennent ces chiffres exactement ? Avec quelle solidité ?"
-- "Le VO₂max : HERITAGE est UNE étude, pas une méta-analyse. Et le range 0 à 1000 mL/min, c'est la variabilité inter-individuelle, pas l'effet typique."
-- Click 1 : "Les seuils LT1/LT2 : la source principale est Holloszy & Coyle 1984 — une revue narrative qui a 40 ans. Et surtout : les valeurs chez les entraînés sont cross-sectionnelles, pas longitudinales."
-- Click 2 : "La CP : les études de training sont surtout sur des non-entraînés. Dire que la CP 'suit le LT2/MLSS' est une assertion théorique."
-- Click 3 : "L'économie : c'est la seule ligne avec deux méta-analyses dans la population cible. La ligne la plus solide."
-- Click 4 : "La légende : vert = méta-analyse, jaune = étude landmark, rouge = revue narrative ou cross-sectionnel."
-- Click 5 : "Et voici la donnée la plus importante de cette diapo. Londeree 1997, la SEULE méta-analyse sur la trainabilité des seuils. Résultat : chez les sédentaires, effet size 2,32 — énorme. Chez les déjà conditionnés : 0,63 — NON SIGNIFICATIF. On manque de preuves méta-analytiques que les seuils se déplacent significativement chez les entraînés."
-- Click 6 : "Et le piège du cross-sectionnel : des marathoniens élites avec un LT2 à 90% du VO₂max — est-ce l'entraînement qui les a mis là, ou la génétique qui les a sélectionnés pour ce sport ? Le cas Radcliffe illustre le concept, mais N=1 ne prouve rien."
--->
-
 ---
 layout: default
 hide: true
@@ -8132,14 +7232,6 @@ hide: true
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Regardez le tableau précédent : LT1 et LT2 sont exprimés en %VO₂max. C'est la convention. Mais c'est aussi un piège mathématique."
-- "L'exemple : un athlète gagne 20% de puissance au seuil, mais son VO₂max augmente de 25%. En pourcentage, le LT2 BAISSE. L'athlète a progressé, mais la métrique dit le contraire. Pourquoi ? Parce que le numérateur et le dénominateur bougent tous les deux."
-- Click 1 : "C'est pas moi qui le dis. Jamnick 2020 dans Sports Medicine : les pourcentages d'ancres maximales ont 'peu de mérite'. Mann 2013 : deux athlètes à 70% VO₂max peuvent être dans des domaines d'intensité complètement différents. Et le consensus ACSM/ESSA de 2025 recommande d'ancrer l'intensité sur les seuils, pas sur des pourcentages."
-- Click 2 : "Le message pratique pour le coach : suivez les WATTS au seuil, les KM/H au seuil, les L/min au seuil. Pas le pourcentage. Le tableau qu'on vient de voir utilise le %VO₂max par convention — mais gardez cette limite en tête quand vous l'utilisez."
--->
 
 ---
 layout: default
@@ -8202,16 +7294,6 @@ hide: true
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- "Le tableau regroupe LT2 et MLSS sur la même ligne, et dit que la CP 'suit'. Mais est-ce vrai ?"
-- "LT2 : un point d'inflexion d'un test incrémental. Dépend de la définition — Faude 2009 en a compté 25 différentes."
-- Click 1 : "MLSS : le gold standard, mais il faut plusieurs visites et le résultat dépend de la durée du palier et du critère de stabilité du lactate."
-- Click 2 : "CP : l'asymptote de la courbe puissance-durée. Typiquement 5 à 15% PLUS HAUTE que le MLSS. Burnley 2019 dit que c'est la CP qui devrait être le gold standard. Dotan 2022 répond : est-ce vraiment un steady-state ou un artefact mathématique ?"
-- Click 3 : "Les données. Rioja 2020, méta-analyse : CP et seuils diffèrent de 6 à 30%. Caen 2022, étude longitudinale : les seuils évoluent de façon INDÉPENDANTE au fil du temps. On ne peut pas les utiliser de façon interchangeable."
-- Click 4 : "La synthèse honnête : ces trois marqueurs sont ordonnés — LT2 en bas, CP en haut — corrélés, mais dissociables. Et ils ne bougent pas forcément ensemble avec l'entraînement. Le tableau simplifie. Maintenant vous savez ce qu'il simplifie."
--->
 
 ---
 layout: default
@@ -8290,17 +7372,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "La chronologie. Ce qui est rapide : le volume plasmatique, en jours. Les mitochondries, en semaines."
-- Click 1 : "Les semaines : densité mitochondriale et capillarisation. C'est là que les premiers gains de VO₂max apparaissent."
-- Click 2 : "Les mois : le shift de seuil devient substantiel, le remodelage cardiaque commence."
-- Click 3 : "Les années : le cœur d'athlète complet, l'optimisation de l'économie."
-- Click 4 : "Le miroir : ce qui se gagne vite se perd vite. Coyle 1984 : ~20-25% des enzymes mitochondriales perdus en 2-4 semaines, ~40% en 8 semaines — demi-vie de déclin ≈ 12 jours. Le plasma en 5 jours. Mais le cœur et l'économie résistent. Et point remarquable : après >10 ans d'entraînement, les valeurs se stabilisent à +50% au-dessus des sédentaires — une mémoire métabolique."
-- Click 5 : "Message 1 pour le coach : le shift de seuil est roi chez l'athlète entraîné. C'est le paramètre le plus modifiable quand le VO₂max plafonne."
-- Click 6 : "Message 2 : l'économie s'accumule sur les années. Le renforcement musculaire aide — 3 à 5% de gain d'économie sans perte de VO₂max."
-- Click 7 : "Message 3 : la variabilité individuelle est ÉNORME. HERITAGE, 0 à 1000 mL/min pour le même programme. C'est pour ça que vos données de Session 6 sont si importantes — c'est VOTRE baseline. Retester après un bloc, c'est la seule façon de savoir ce qui a changé pour votre athlète."
--->
 
 <!-- OLD DETAILED SLIDES REMOVED — replaced by condensed version above -->
 ---
@@ -8366,18 +7437,6 @@ CP/CS <strong>spécifique par modalité</strong>. Les frontières bougent avec l
 </div>
 </div>
 
-<!--
-NARRATION :
-- Click 1 : "G1 Cycliste : il navigue entre lourd et sévère. CP directement mesurable avec le capteur de puissance."
-- Click 2 : "G2 Marathon : domaine lourd. Sous CP. La limite c'est pas le VO₂max, c'est la fraction d'utilisation, l'économie, et la durabilité — le shift des seuils pendant les 2h30 de course."
-- Click 3 : "G3 Judoka : intermittent, oscillation sévère-extrême. Le modèle des domaines est utile pour comprendre la demande, mais l'activité est stochastique — pas à charge constante."
-- Click 4 : "G4 Rameur : 6 à 7 minutes au-dessus de CP. Domaine sévère pur. La gestion du W' est LA stratégie de course."
-- Click 5 : "G5 Triathlon : le cas le plus complexe. CP différente en natation, vélo et course. Et les frontières bougent avec l'exercice préalable — la durabilité en action."
-- Click 6 : "Exercice pour la suite : prenez vos données de Session 6 et appliquez trois cadres différents au même athlète. C'est le meilleur moyen de comprendre que le cadre change l'interprétation."
--->
-
-
-
 ---
 layout: cover
 ---
@@ -8438,11 +7497,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-"Vos données devaient être traitées avant d'arriver. Si ce n'est pas le cas, faites de votre mieux avec ce que vous avez — c'est aussi une compétence professionnelle. Le timer est lancé."
--->
-
 ---
 layout: default
 ---
@@ -8451,22 +7505,16 @@ layout: default
 
 <div class="mt-4">
 
-<div class="rounded-xl px-6 py-5 mb-5" style="background: linear-gradient(135deg, rgba(44,47,101,0.06) 0%, rgba(197,159,105,0.08) 100%); border: 1.5px solid rgba(197, 159, 105, 0.25);">
-  <div class="text-sm leading-relaxed" style="color: var(--insep-navy);">
-    <em>"Le même coach qui vous a écrit en début de module, qui a répondu à vos mails, qui vous a challengé sur vos choix de protocole. Aujourd'hui, ce coach est dans la salle. Il veut comprendre ce que vous avez trouvé, ce que ça signifie pour son athlète, et ce qu'il doit faire ensuite."</em>
-  </div>
-</div>
-
 <div class="grid grid-cols-3 gap-4 mt-4">
 
 <div v-click class="rounded-lg px-4 py-3 text-center" style="background: rgba(44,47,101,0.05); border: 1.5px solid rgba(44,47,101,0.12);">
-  <div class="text-2xl font-800 mb-1" style="color: var(--insep-navy);">14'</div>
+  <div class="text-2xl font-800 mb-1" style="color: var(--insep-navy);">15'</div>
   <div class="text-xs font-600" style="color: var(--insep-navy);">Présentation</div>
   <div class="text-[0.65rem] text-gray-500 mt-1">Autonome. Tous les membres parlent.</div>
 </div>
 
 <div v-click class="rounded-lg px-4 py-3 text-center" style="background: rgba(197,159,105,0.06); border: 1.5px solid rgba(197,159,105,0.2);">
-  <div class="text-2xl font-800 mb-1" style="color: var(--insep-gold-dark);">3'</div>
+  <div class="text-2xl font-800 mb-1" style="color: var(--insep-gold-dark);">5'</div>
   <div class="text-xs font-600" style="color: var(--insep-gold-dark);">Questions des pairs</div>
   <div class="text-[0.65rem] text-gray-500 mt-1">Au moins 1 question d'un groupe travaillant sur un sport différent.</div>
 </div>
@@ -8480,13 +7528,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "14 minutes de présentation. Autonome. Pas de questions pendant. TOUS les membres doivent parler — si quelqu'un est silencieux, je l'interrogerai directement."
-- Click 2 : "3 minutes de questions des autres groupes. Au moins une question doit venir d'un groupe qui travaille sur un AUTRE sport."
-- Click 3 : "Et puis 5 minutes avec votre coach. En personnage. Je vais cibler mes questions à des individus précis — pas juste au porte-parole du groupe."
--->
 
 ---
 layout: default
@@ -8555,17 +7596,7 @@ layout: default
 </table>
 </div>
 
-<div v-click class="mt-3 rounded-lg px-4 py-2" style="background: rgba(197,159,105,0.06); border-left: 3px solid var(--insep-gold);">
-  <div class="text-xs text-gray-600"><strong>Évaluation intra-groupe</strong> (Google Form, 48h après la séance) : contribution au labo, analyse, présentation, engagement intellectuel, fiabilité. Peut moduler la note individuelle de <strong>±2 points</strong>.</div>
 </div>
-
-</div>
-
-<!--
-NARRATION :
-"Voici la grille. Vous en avez 4 exemplaires — une pour chaque groupe que vous n'êtes PAS. Remplissez pendant ou juste après chaque présentation. Soyez honnêtes et précis — vos évaluations comptent pour 25% de leur note."
-"L'évaluation intra-groupe, c'est différent — c'est entre vous et moi. Google Form envoyé après la séance. Ça peut modifier votre note individuelle de plus ou moins 2 points par rapport à la note du groupe."
--->
 
 ---
 layout: section
@@ -8574,11 +7605,6 @@ layout: section
 # Présentations orales
 
 Rapport au coach
-
-<!--
-NARRATION :
-"C'est parti. Premier groupe, vous avez 14 minutes. Le timer est lancé."
--->
 
 ---
 layout: default
@@ -8613,14 +7639,6 @@ layout: default
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Première question : on a vu des méthodes différentes — Dmax, V-slope, log-log, seuils fixes. Est-ce qu'elles donnent le même résultat ? Qui veut comparer ?"
-- Click 2 : "Deuxième : c'est quoi le facteur le plus entraînable ? Le seuil ? L'économie ? La puissance critique ? Est-ce que la question a même un sens ?"
-- Click 3 : "Le VO₂max — c'est le premier truc qu'on regarde, mais est-ce que c'est vraiment le plus important ? Qu'est-ce que ce module vous a appris ?"
-- Click 4 : "Dernière question : si votre coach vous rappelle dans 6 mois pour un nouveau bilan, vous testez quoi en priorité ?"
--->
 
 ---
 layout: default
@@ -8672,11 +7690,6 @@ layout: default
 
 </div>
 
-<!--
-NARRATION :
-- "Chaque coach a répondu. Chaque email contient une question supplémentaire — c'est cette question que vous devez traiter dans votre rapport écrit."
--->
-
 ---
 layout: default
 ---
@@ -8720,18 +7733,9 @@ layout: default
     <div class="text-[0.65rem] text-gray-500 leading-relaxed">À soumettre avec le rapport. Pas de restriction — transparence sur l'utilisation.</div>
   </div>
 
-  <div class="rounded-lg px-4 py-3" style="background: rgba(197,159,105,0.06); border: 1px solid rgba(197,159,105,0.15);">
-    <div class="text-xs font-600 mb-1" style="color: var(--insep-gold-dark);">Évaluation intra-groupe</div>
-    <div class="text-[0.65rem] text-gray-500 leading-relaxed">Google Form envoyé par email. Anonyme. 48h pour répondre. Peut moduler votre note de ±2 pts.</div>
-  </div>
 </div>
 
 </div>
-
-<!--
-NARRATION :
-"Le rapport : 2 à 3 pages. Un briefing pour le coach. Pas 15 pages de remplissage — je veux de la synthèse. La question de suivi du coach DOIT être traitée dans le rapport. Le log d'IA : on ne vous interdit rien, on vous demande d'être transparents."
--->
 
 ---
 layout: center
@@ -8740,11 +7744,11 @@ layout: center
 <div class="text-center max-w-2xl mx-auto">
 
 <div class="text-lg mb-6" style="color: var(--insep-navy); line-height: 1.6;">
-  <em>"Pendant 8 séances, j'ai été Patrick, Nadia, Thierry, Clément et Isabelle.</em>
+  <em>Pendant 8 séances, vous avez accompagné Patrick, Nadia, Thierry, Clément et Isabelle et leurs atheltes</em>
 </div>
 
 <div v-click class="text-sm text-gray-600 mb-6 leading-relaxed">
-  Certains d'entre vous l'ont deviné, d'autres non. Ce qui compte, c'est que chaque échange vous a forcé à réfléchir comme des <strong>professionnels</strong>, pas comme des étudiants qui cherchent la bonne réponse.
+  J'espere que chaque échange vous a forcé à réfléchir comme des <strong>professionnels</strong>, pas comme des étudiants qui cherchent la bonne réponse.
 </div>
 
 <div v-click class="text-sm text-gray-600 mb-8 leading-relaxed">
@@ -8759,10 +7763,3 @@ layout: center
 </div>
 
 </div>
-
-<!--
-NARRATION :
-- Click 1 : "Certains ont compris que les 5 coachs, c'était moi. D'autres non. L'important c'est pas le masque — c'est que le format vous a forcé à réfléchir autrement."
-- Click 2 : "L'objectif de ce module n'a jamais été de vous donner des réponses. C'était de vous apprendre à poser les bonnes questions. Regardez les questions que vous posez maintenant comparé à la séance 1."
-- Click 3 : "Merci pour votre travail. Rapport pour le 9 avril. Bonne rédaction."
--->
