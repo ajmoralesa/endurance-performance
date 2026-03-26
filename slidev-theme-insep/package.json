@@ -1,0 +1,24 @@
+{
+  "name": "slidev-theme-insep",
+  "version": "1.0.0",
+  "description": "INSEP official branding theme for Slidev presentations",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "slidev": {
+    "colorSchema": "both",
+    "defaults": {
+      "fonts": {
+        "sans": "Jost",
+        "mono": "JetBrains Mono"
+      },
+      "hightlighter": "shiki"
+    },
+    "themeConfig": {
+      "primary": "#2C2F65",
+      "gold": "#C59F69",
+      "red": "#C5243D"
+    }
+  }
+}

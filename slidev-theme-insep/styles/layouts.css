@@ -1,0 +1,101 @@
+/* ---- Cover layout ---- */
+
+.slidev-layout.cover h1 {
+  color: #ffffff;
+  font-size: 3.5rem;
+  line-height: 1.15;
+  padding-bottom: 0.3em;
+}
+
+.slidev-layout.cover h1::after {
+  background: linear-gradient(90deg, var(--insep-gold), transparent);
+  width: 80px;
+  height: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.slidev-layout.cover h2 {
+  color: var(--insep-gold-light);
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.slidev-layout.cover p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---- Section layout ---- */
+
+.slidev-layout.section h1 {
+  color: #ffffff;
+  font-size: 3rem;
+  text-align: center;
+  padding-bottom: 0.4em;
+}
+
+.slidev-layout.section h1::after {
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  background: linear-gradient(90deg, var(--insep-gold), var(--insep-gold-light));
+}
+
+/* ---- Fact layout ---- */
+
+.slidev-layout.fact h1 {
+  color: var(--insep-navy);
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  padding-bottom: 0;
+  margin-bottom: 0.2em;
+}
+
+.slidev-layout.fact h1::after {
+  display: none;
+}
+
+.slidev-layout.fact p {
+  color: var(--insep-gold-dark);
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+html.dark .slidev-layout.fact h1 {
+  color: #ffffff;
+}
+
+html.dark .slidev-layout.fact p {
+  color: var(--insep-gold);
+}
+
+/* ---- Quote layout ---- */
+
+.slidev-layout.quote blockquote {
+  font-size: 1.5rem;
+  border-left-width: 5px;
+  padding-left: 1.5em;
+}
+
+.slidev-layout.quote blockquote p {
+  line-height: 1.6;
+}
+
+/* ---- End layout ---- */
+
+.slidev-layout.end h1 {
+  color: var(--insep-gold);
+  font-size: 3rem;
+  text-align: center;
+}
+
+.slidev-layout.end h1::after {
+  display: none;
+}
+
+.slidev-layout.end p {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}

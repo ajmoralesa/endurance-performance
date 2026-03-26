@@ -1,0 +1,18 @@
+{
+  "name": "endurance_performance",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export",
+    "validate:citations": "node scripts/validate-citations.mjs"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.13.0",
+    "vue": "^3.5.27"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.58.2"
+  }
+}

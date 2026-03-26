@@ -1,0 +1,186 @@
+:root {
+  --slidev-theme-primary: #2C2F65;
+  --slidev-theme-gold: #C59F69;
+  --slidev-theme-red: #C5243D;
+
+  --insep-navy: #2C2F65;
+  --insep-blue: #2C2F65;  /* alias used by slides copied from FFTri */
+  --insep-gold: #C59F69;
+  --insep-red: #C5243D;
+  --insep-gold-light: #E1CA88;
+  --insep-gold-pale: #F9E9CA;
+  --insep-gold-dark: #B38D52;
+}
+
+/* ---- Base layout ---- */
+
+.slidev-layout {
+  position: relative;
+  height: 100%;
+}
+
+/* ---- Headings ---- */
+
+.slidev-layout h1 {
+  color: var(--insep-navy);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  position: relative;
+  padding-bottom: 0.35em;
+  margin-bottom: 0.6em;
+}
+
+.slidev-layout h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--insep-gold), var(--insep-gold-light));
+  border-radius: 2px;
+}
+
+.slidev-layout h2 {
+  color: var(--insep-navy);
+  font-weight: 600;
+}
+
+.slidev-layout h3 {
+  color: var(--insep-gold-dark);
+  font-weight: 600;
+}
+
+/* ---- Links ---- */
+
+.slidev-layout a {
+  color: var(--insep-gold-dark);
+  text-decoration: underline;
+  text-decoration-color: var(--insep-gold);
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+
+.slidev-layout a:hover {
+  color: var(--insep-navy);
+}
+
+/* ---- Blockquotes ---- */
+
+.slidev-layout blockquote {
+  border-left: 4px solid var(--insep-gold);
+  padding-left: 1em;
+  color: #555;
+  font-style: italic;
+}
+
+/* ---- Tables ---- */
+
+.slidev-layout table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.slidev-layout table th {
+  background: var(--insep-navy);
+  color: white;
+  font-weight: 600;
+  padding: 0.5em 0.75em;
+  text-align: left;
+}
+
+.slidev-layout table td {
+  padding: 0.5em 0.75em;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.slidev-layout table tr:nth-child(even) td {
+  background: var(--insep-gold-pale);
+}
+
+/* ---- Lists ---- */
+
+.slidev-layout li::marker {
+  color: var(--insep-gold);
+}
+
+/* ---- Strong / em ---- */
+
+.slidev-layout strong {
+  color: var(--insep-navy);
+  font-weight: 700;
+}
+
+/* ---- KBD / inline code ---- */
+
+.slidev-layout :not(pre) > code {
+  background: var(--insep-gold-pale);
+  color: var(--insep-navy);
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* ---- Dark mode ---- */
+
+html.dark .slidev-layout h1,
+html.dark .slidev-layout h2 {
+  color: #ffffff;
+}
+
+html.dark .slidev-layout h1::after {
+  background: linear-gradient(90deg, var(--insep-gold), var(--insep-gold-light));
+}
+
+html.dark .slidev-layout h3 {
+  color: var(--insep-gold);
+}
+
+html.dark .slidev-layout a {
+  color: var(--insep-gold);
+}
+
+html.dark .slidev-layout a:hover {
+  color: var(--insep-gold-light);
+}
+
+html.dark .slidev-layout blockquote {
+  color: #ccc;
+}
+
+html.dark .slidev-layout strong {
+  color: #ffffff;
+}
+
+html.dark .slidev-layout table th {
+  background: var(--insep-navy);
+}
+
+html.dark .slidev-layout table td {
+  border-bottom-color: #444;
+}
+
+html.dark .slidev-layout table tr:nth-child(even) td {
+  background: rgba(197, 159, 105, 0.1);
+}
+
+html.dark .slidev-layout :not(pre) > code {
+  background: rgba(197, 159, 105, 0.15);
+  color: var(--insep-gold-light);
+}
+
+/* ---- Reference / citation line ---- */
+
+.ref-line {
+  font-size: 0.45rem;
+  opacity: 0.4;
+  text-align: right;
+  font-style: italic;
+  color: var(--insep-navy);
+}
+
+.ref-line a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

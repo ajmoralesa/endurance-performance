@@ -1,0 +1,34 @@
+/* Shiki code block styling */
+
+.slidev-layout pre {
+  border-radius: 8px;
+  border: 1px solid rgba(44, 47, 101, 0.15);
+}
+
+html.dark .slidev-layout pre {
+  border-color: rgba(197, 159, 105, 0.2);
+}
+
+/* Shiki token overrides for light mode */
+
+.shiki.vitesse-light {
+  --shiki-color-text: #2C2F65;
+  --shiki-color-background: #faf9f7;
+  --shiki-token-comment: #999;
+  --shiki-token-string: #B38D52;
+  --shiki-token-keyword: #C5243D;
+  --shiki-token-function: #2C2F65;
+  --shiki-token-constant: #C59F69;
+}
+
+/* Shiki token overrides for dark mode */
+
+html.dark .shiki.vitesse-dark {
+  --shiki-color-text: #E1CA88;
+  --shiki-color-background: #1a1b3a;
+  --shiki-token-comment: #666;
+  --shiki-token-string: #C59F69;
+  --shiki-token-keyword: #e06070;
+  --shiki-token-function: #E1CA88;
+  --shiki-token-constant: #D6BD7B;
+}
