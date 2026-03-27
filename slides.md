@@ -16,10 +16,10 @@ M1 STAPS EOPS — Accompagnement Scientifique de la Performance
 
 <div class="mt-12">
 
-A. Morales & J. Garcia | Mars 2026
+A. Morales | Mars 2026
 
 <div class="text-sm mt-1" style="color: rgba(255,255,255,0.6);">
-antonio.morales@insep.fr · joan.garcia@insep.fr
+antonio.morales@insep.fr
 </div>
 
 </div>
